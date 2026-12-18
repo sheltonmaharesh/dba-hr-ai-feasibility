@@ -20,7 +20,7 @@ FS=float(sys.argv[1]) if len(sys.argv)>1 else 16
 # slide 1
 tf=shape(S[0],'Google Shape;139;p1').text_frame
 tf.paragraphs[0].runs[0].text='Name: Shelton Sundersingh'
-tf.paragraphs[1].runs[0].text='Walsh Student ID: MLOM19030'
+tf.paragraphs[1].runs[0].text='Walsh Student ID: 0292777'
 for pr in tf.paragraphs[2:]:
     for r in pr.runs[1:]: r.text=''
 # slide 2
