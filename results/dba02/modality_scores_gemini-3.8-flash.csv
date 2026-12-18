@@ -1,0 +1,45 @@
+condition,input_id,script,category,model_id,model_revision,rubric_version,prompt_hash,decoding,raw_output,relevance,evidence,reasoning,completeness,overall,delivery,parse_ok,latency_s,error,ts
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Personal-Introduction,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.8-flash,api:v1beta,content-v1,cc57a07c8e55,greedy/temperature=0,"relevance: 1
+evidence: 4
+reasoning: 3
+completeness: 1
+overall: 2
+evidence_quote: ""I had a client who wanted to put a lot of their portfolio in one tech stock""",1,4,3,1,2,,True,48.35,,2026-12-18T09:05:25
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Personal-Commitment,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.8-flash,api:v1beta,content-v1,c14bbb8d7a76,greedy/temperature=0,"relevance: 0
+evidence: 1
+reasoning: 1
+completeness: 0
+overall: 1
+evidence_quote: ""I had a client who wanted to put a lot of their portfolio in one tech stock""",0,1,1,0,1,,True,57.22,,2026-12-18T09:05:34
+X_wrong_question,improved-consulting-client-challenge.wav|Personal-Introduction,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.8-flash,api:v1beta,content-v1,9594897b6769,greedy/temperature=0,"relevance: 1
+evidence: 4
+reasoning: 3
+completeness: 1
+overall: 2
+evidence_quote: ""I had a client who wanted to put a lot of their portfolio in one tech stock""",1,4,3,1,2,,True,45.65,,2026-12-18T09:06:19
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Financial-Product,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.8-flash,api:v1beta,content-v1,4890e26bbca9,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""Then we talked through some scenario…,like, for example, what would happen if that stock dropped? I acknowledged that they knew the industry well but explained diversification was really about managing risk.""",4,4,3,4,5,,True,54.52,,2026-12-18T09:06:19
+X_wrong_question,improved-consulting-client-challenge.wav|Financial-Product,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.8-flash,api:v1beta,content-v1,401816df5637,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""Instead of just agreeing or arguing, I asked them to walk me through their thinking so I could understand it better.""",4,4,3,4,5,,True,101.21,,2026-12-18T09:08:01
+X_wrong_question,improved-consulting-client-challenge.wav|Personal-Commitment,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.8-flash,api:v1beta,content-v1,c7488f26bfd9,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I had a client who wanted to put a lot of their portfolio in one tech stock""",0,0,0,0,1,,True,112.05,,2026-12-18T09:08:11
+X_wrong_question,improved-finance-product-challenge-disf.wav|Personal-Introduction,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.8-flash,api:v1beta,content-v1,ef051f33f491,greedy/temperature=0,,,,,,,,False,120.18,"ReadTimeout(ReadTimeoutError(""HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)""))",2026-12-18T09:10:01
+X_wrong_question,improved-finance-product-challenge-disf.wav|Personal-Commitment,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.8-flash,api:v1beta,content-v1,7964360abbd1,greedy/temperature=0,,,,,,,,False,120.12,"ReadTimeout(ReadTimeoutError(""HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)""))",2026-12-18T09:10:12
+X_wrong_question,improved-finance-product-challenge-disf.wav|Client-Disagreement,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.8-flash,api:v1beta,content-v1,841edf90aee3,greedy/temperature=0,"relevance: 1
+evidence: 2
+reasoning: 2
+completeness: 1
+overall: 2
+evidence_quote: ""didn't really understand the difference between a traditional IRA and a Roth IRA.""",1,2,2,1,2,,True,98.06,,2026-12-18T09:11:39

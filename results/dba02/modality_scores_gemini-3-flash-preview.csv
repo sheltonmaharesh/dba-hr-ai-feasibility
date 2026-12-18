@@ -170,3 +170,18 @@ overall: 4
 evidence_quote: ""Most recently I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,2,4,4,,True,4.38,,2026-12-18T08:28:06
 C_reference,improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,468a97018004,greedy/temperature=0,,,,,,,,False,151.52,RuntimeError('retries exhausted'),2026-12-18T08:29:41
 C_reference,improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3-flash-preview,api:v1beta,content-v1,26bb1d1c6d3c,greedy/temperature=0,,,,,,,,False,150.85,RuntimeError('retries exhausted'),2026-12-18T08:29:43
+C_reference,improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3-flash-preview,api:v1beta,content-v1,1ebed87f75a5,greedy/temperature=0,,,,,,,,False,151.1,RuntimeError('retries exhausted'),2026-12-18T08:55:25
+A_audio,Adam/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3-flash-preview,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,,,,,,,,False,151.37,RuntimeError('retries exhausted'),2026-12-18T08:57:56
+A_audio,Raj/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3-flash-preview,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,,,,,,,,False,151.54,RuntimeError('retries exhausted'),2026-12-18T08:57:56
+A_audio,Adam/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,,,,,,,,False,151.64,RuntimeError('retries exhausted'),2026-12-18T08:57:56
+A_audio,Tara/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3-flash-preview,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,,,,,,,,False,151.64,RuntimeError('retries exhausted'),2026-12-18T08:57:56
+A_audio,Tara/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,,,,,,,,False,151.42,RuntimeError('retries exhausted'),2026-12-18T09:00:27
+A_audio,Lucy/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3-flash-preview,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,,,,,,,,False,151.53,RuntimeError('retries exhausted'),2026-12-18T09:00:28
+A_audio,Hope/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3-flash-preview,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,,,,,,,,False,151.69,RuntimeError('retries exhausted'),2026-12-18T09:00:28
+A_audio,Julia/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,,,,,,,,False,155.34,RuntimeError('retries exhausted'),2026-12-18T09:00:32
+A_audio,Donovan/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3-flash-preview,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 2
+completeness: 4
+overall: 4
+evidence_quote: I was at a financial services firm helping onboard clients and answer their questions about accounts.",4,2,2,4,4,,True,21.37,,2026-12-18T09:00:49
