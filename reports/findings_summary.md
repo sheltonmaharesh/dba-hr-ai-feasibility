@@ -63,17 +63,17 @@ Other results:
 
 ### Rubric self-check
 - GPS, SPS and Purpose are one sentence each, and each starts with the required words.
-- **GPS:** says who is affected (employers using artificial intelligence-assisted recruitment), what is wrong (accent-related disparities in audio-based assessments) and the consequence (less reliable screening). It has 3 citations.
-- **SPS:** repeats the GPS word for word and narrows only the context, to English-language job interviews. It has 3 citations.
+- **GPS:** says who is affected (employers using artificial intelligence-assisted recruitment), what is wrong (accent-related disparities in audio-based assessments) and the consequence (less reliable screening). It has 2 citations.
+- **SPS:** repeats the GPS word for word and narrows only the context, to English-language job interviews. It has 2 citations.
 - **Purpose:** names the method and design (quantitative experimental) and uses the verb "determine".
-  - Independent variables: assessment modality (audio vs transcript) and accent group.
+  - Independent variables: assessment modality (audio vs transcript), accent group and AI model.
   - Dependent variable: candidate assessment scores.
   - The transcript-based assessment is the comparison condition.
 - **Significance:** 3 sentences, each with 2 citations. It covers 3 beneficiary groups: research, employers and human resource leaders, and AI governance professionals.
-- **Sources:** 7 distinct peer-reviewed sources from 2020-2026. "AI" is spelled out as "artificial intelligence", following the Walsh guidance to avoid abbreviations.
+- **Sources:** 6 distinct peer-reviewed sources from 2020-2026 (Koenecke et al. 2020 dropped because it is no longer cited in the text). "AI" is spelled out as "artificial intelligence", following the Walsh guidance to avoid abbreviations.
 - **Points to raise with the mentor:**
   1. Whether "representative of English-language job interviews" holds for the data. A gated real-human interview corpus is requested; synthetic voices serve as replication.
-  2. Whether the assessor model should be named as a third independent variable.
+  2. Keep the multi-model comparison in the final design, now that the Purpose names it.
   3. Walsh's confirmation that model-generated scores count as secondary data.
 
 
