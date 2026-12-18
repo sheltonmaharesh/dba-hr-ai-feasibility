@@ -39,6 +39,8 @@ def voice_gap_tests(v, col):
     return out
 
 
+ADV = float(os.environ.get("ADV", "6"))
+
 def analyze(model):
     s = pd.read_csv(os.path.join(D, f"modality_scores_{model}.csv"))
     meta = clip_table(); meta["clip_id"] = meta.speaker_name + "/" + meta.script_filename
@@ -68,7 +70,8 @@ def analyze(model):
     desc = W.groupby("accent")[["A_overall", "B_overall", "C_overall", "A_total", "B_total", "wer"]].mean().round(3)
     desc.to_csv(os.path.join(D, f"accent_means_{model}.csv"))
     res["accent_means"] = desc.to_dict()
-    res["ceiling_share_overall_7"] = {c: float((W[f"{c}_overall"] == 7).mean()) for c in "ABC"}
+    TOP = 10 if "strict" in model else 7
+    res["ceiling_share_overall_7"] = {c: float((W[f"{c}_overall"] == TOP).mean()) for c in "ABC"}  # share at top of scale
     res["sd_overall"] = {c: float(W[f"{c}_overall"].std()) for c in "ABC"}
     # H1: accent gaps within each condition (voice level). C is identical text across voices -> zero by construction.
     res["H1_audio_overall"] = voice_gap_tests(V, "A_overall")
@@ -100,11 +103,11 @@ def analyze(model):
     # simulated screening decision (NOT a hiring outcome): advance if overall >= 6
     sim = {}
     for c in "AB":
-        vv = W.dropna(subset=[f"{c}_overall"]).assign(adv=lambda x: x[f"{c}_overall"] >= 6).groupby("accent").adv.agg(["sum", "count"])
+        vv = W.dropna(subset=[f"{c}_overall"]).assign(adv=lambda x: x[f"{c}_overall"] >= ADV).groupby("accent").adv.agg(["sum", "count"])
         sim[c] = {a: f"{int(r_['sum'])}/{int(r_['count'])}" for a, r_ in vv.iterrows()}
     for c in "AB":
         res[f"advance_gap_vs_American_{c}"] = {a: float(int(sim[c][a].split("/")[0]) / int(sim[c][a].split("/")[1]) - int(sim[c]["American"].split("/")[0]) / int(sim[c]["American"].split("/")[1])) for a in ACC}
-    sim["C"] = f"{int((W.C_overall >= 6).sum())}/{len(W)} (identical by construction)"
+    sim["C"] = f"{int((W.C_overall >= ADV).sum())}/{len(W)} (identical by construction)"
     res["simulated_advance_ge6"] = sim
     json.dump(res, open(os.path.join(D, f"analysis_{model}.json"), "w"), indent=1, default=float)
     return res, W

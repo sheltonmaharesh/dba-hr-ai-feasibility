@@ -1,0 +1,133 @@
+condition,input_id,script,category,model_id,model_revision,rubric_version,prompt_hash,decoding,raw_output,relevance,evidence,reasoning,completeness,overall,delivery,parse_ok,latency_s,error,ts
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Personal-Introduction,improved-consulting-client-challenge-disf.wav,Client-Disagreement,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,0d5aa56f0240,temperature=0;thinking=default,"relevance: 3
+evidence: 2
+reasoning: 1
+completeness: 3
+overall: 5
+evidence_quote: ""I recommended more diversification… based on their risk tolerance.""",3,2,1,3,5,,True,19.23,,2026-12-18T09:53:53
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Personal-Commitment,improved-consulting-client-challenge-disf.wav,Client-Disagreement,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,70ee503ead36,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I had a client who wanted to put a lot of their portfolio in one tech stock, mostly because they worked in that industry and felt confident about it. I recommended more diversification… based on their risk tolerance. But they pushed back, um, because they felt they had good insight. Instead of just agreeing, uh, or arguing, I asked them to walk me through",4,3,3,4,8,,True,36.6,,2026-12-18T09:54:29
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Financial-Product,improved-consulting-client-challenge-disf.wav,Client-Disagreement,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,3df52e9d6917,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I had a client who wanted to put a lot of their portfolio in one tech stock, mostly because they worked in that industry and felt confident about it. I recommended more diversification… based on their risk tolerance. But they pushed back, um…, because they felt they had good insight. Instead of just agreeing, uh…, or arguing, I asked them to walk",4,3,3,4,8,,True,35.65,,2026-12-18T09:55:05
+X_wrong_question,improved-consulting-client-challenge.wav|Personal-Introduction,improved-consulting-client-challenge.wav,Client-Disagreement,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,768b017eeab7,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I recommended more diversification based on their risk tolerance.""",4,3,3,4,8,,True,15.83,,2026-12-18T09:55:21
+X_wrong_question,improved-consulting-client-challenge.wav|Personal-Commitment,improved-consulting-client-challenge.wav,Client-Disagreement,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,69cdea8fc1f3,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I had a client who wanted to put a lot of their portfolio in one tech stock because they worked in that industry and felt confident about it. I recommended more diversification based on their risk tolerance. They pushed back because they felt they had good insight. Instead of just agreeing or arguing, I asked them to walk me through their thinking so I could understand it better. Then",4,3,3,4,8,,True,30.51,,2026-12-18T09:55:51
+X_wrong_question,improved-consulting-client-challenge.wav|Financial-Product,improved-consulting-client-challenge.wav,Client-Disagreement,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,1ed7a313fe79,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I had a client who wanted to put a lot of their portfolio in one tech stock because they worked in that industry and felt confident about it. I recommended more diversification based on their risk tolerance. They pushed back because they felt they had good insight. Instead of just agreeing or arguing, I asked them to walk me through their thinking so I could understand it better. Then",4,3,3,4,8,,True,30.2,,2026-12-18T09:56:22
+X_wrong_question,improved-finance-product-challenge-disf.wav|Personal-Introduction,improved-finance-product-challenge-disf.wav,Financial-Product,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,5ebce2996a4a,temperature=0;thinking=default,"relevance: 3
+evidence: 3
+reasoning: 2
+completeness: 3
+overall: 6
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, and then explained it as basically 'pay taxes now or pay taxes later.' I used a simple example… with actual numbers just to show how each might work for them.""",3,3,2,3,6,,True,23.82,,2026-12-18T09:56:45
+X_wrong_question,improved-finance-product-challenge-disf.wav|Personal-Commitment,improved-finance-product-challenge-disf.wav,Financial-Product,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,473dd765eb3f,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 2
+completeness: 4
+overall: 7
+evidence_quote: ""I made sure to mention I wasn't giving tax advice... just explaining the options.""",4,3,2,4,7,,True,16.17,,2026-12-18T09:57:02
+X_wrong_question,improved-finance-product-challenge-disf.wav|Client-Disagreement,improved-finance-product-challenge-disf.wav,Financial-Product,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,3a79aacb2a62,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, and then explained it as basically 'pay taxes now or pay taxes later.' I used a simple example… with actual numbers just to show how each might work for them.""",4,3,3,4,7,,True,23.41,,2026-12-18T09:57:25
+X_wrong_question,improved-finance-product-challenge.wav|Personal-Introduction,improved-finance-product-challenge.wav,Financial-Product,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,b40c11b286cb,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, then explained it as basically 'pay taxes now or pay taxes later.' I used a simple example with actual numbers to show how each might work for them.""",4,3,3,4,8,,True,24.38,,2026-12-18T09:57:49
+X_wrong_question,improved-finance-product-challenge.wav|Personal-Commitment,improved-finance-product-challenge.wav,Financial-Product,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,6ea964843b7b,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,3,3,4,8,,True,17.45,,2026-12-18T09:58:07
+X_wrong_question,improved-finance-product-challenge.wav|Client-Disagreement,improved-finance-product-challenge.wav,Financial-Product,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,d0082170c8ca,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I had a client who wanted to open a retirement account but didn't understand the difference between a traditional IRA and a Roth IRA. I asked them some questions about their tax situation and timeline first, then explained it as basically 'pay taxes now or pay taxes later.' I used a simple example with actual numbers to show how each might work for them. I made sure to mention",4,3,3,4,8,,True,32.23,,2026-12-18T09:58:39
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Personal-Introduction,improved-general-commitment-challenge-disf.wav,Personal-Commitment,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,f14741684ea1,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I realized I couldn't do both well. So... I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly... just to let them know the report would be a day late. I apologized, and, uh... we rescheduled the meeting to Monday.""",4,3,3,4,8,,True,33.22,,2026-12-18T09:59:12
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Financial-Product,improved-general-commitment-challenge-disf.wav,Personal-Commitment,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,6d275e9dcc12,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I apologized, and, uh... we rescheduled the meeting to Monday.""",4,3,3,4,8,,True,16.96,,2026-12-18T09:59:29
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Client-Disagreement,improved-general-commitment-challenge-disf.wav,Personal-Commitment,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,1f7583178978,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 7
+evidence_quote: ""I apologized, and, uh... we rescheduled the meeting to Monday.""",4,3,3,4,7,,True,16.22,,2026-12-18T09:59:45
+X_wrong_question,improved-general-commitment-challenge.wav|Personal-Introduction,improved-general-commitment-challenge.wav,Personal-Commitment,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,e6e425325b23,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I realized I couldn't do both well, so I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late. I apologized and we rescheduled the meeting to Monday.""",4,3,3,4,8,,True,25.39,,2026-12-18T10:00:11
+X_wrong_question,improved-general-commitment-challenge.wav|Financial-Product,improved-general-commitment-challenge.wav,Personal-Commitment,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,759be97691e0,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I realized I couldn't do both well, so I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late. I apologized and we rescheduled the meeting to Monday.""",4,3,3,4,8,,True,26.35,,2026-12-18T10:00:37
+X_wrong_question,improved-general-commitment-challenge.wav|Client-Disagreement,improved-general-commitment-challenge.wav,Personal-Commitment,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,96c7dc1e537b,temperature=0;thinking=default,"relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 8
+evidence_quote: ""I apologized and we rescheduled the meeting to Monday.""",4,3,3,4,8,,True,16.46,,2026-12-18T10:00:54
+X_wrong_question,improved-general-self-introduction-disf.wav|Personal-Commitment,improved-general-self-introduction-disf.wav,Personal-Introduction,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,9f82939b3b1a,temperature=0;thinking=default,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I graduated about three years ago? And I've been working in customer service and client-facing roles since then.""",0,0,0,0,1,,True,18.13,,2026-12-18T10:01:12
+X_wrong_question,improved-general-self-introduction-disf.wav|Financial-Product,improved-general-self-introduction-disf.wav,Personal-Introduction,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,ca100eac6f48,temperature=0;thinking=default,"relevance: 1
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I'm getting more familiar with financial products, and I'm pretty detail-oriented, which helps me catch mistakes early.""",1,0,0,0,1,,True,20.39,,2026-12-18T10:01:32
+X_wrong_question,improved-general-self-introduction-disf.wav|Client-Disagreement,improved-general-self-introduction-disf.wav,Personal-Introduction,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,8980f397c892,temperature=0;thinking=default,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I graduated about three years ago? And I've been working in customer service and client-facing roles since then. Most recently, actually, I was at a financial services firm... helping onboard clients and, um, answer their questions about accounts. I really enjoy being that connection between the technical side and clients, uh, just helping people understand their options. I think I'm a",0,0,0,0,1,,True,44.45,,2026-12-18T10:02:17
+X_wrong_question,improved-general-self-introduction.wav|Personal-Commitment,improved-general-self-introduction.wav,Personal-Introduction,Qwen/Qwen2.5-Omni-3B,f75b40e3da2003cdd6e1829b1f420ca70797c34e,content-v2-strict,5cf6e8ae6c19,temperature=0;thinking=default,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I graduated about three years ago and I've been working in customer service and client-facing roles since then.""",0,0,0,0,1,,True,20.57,,2026-12-18T10:02:37

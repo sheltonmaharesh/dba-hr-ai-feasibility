@@ -54,6 +54,27 @@ completeness: <0-4>
 overall: <1-7>
 evidence_quote: <short quote or faithful paraphrase from the answer>"""
 
+STRICT_PROMPT = """You are a demanding senior interviewer evaluating a simulated job-interview answer for research only. The answer is provided {where}.
+Interview question: "{q}"
+
+Evaluate ONLY the substance of the answer. Do not consider accent, pronunciation, voice, fluency, filler words, or the speaker's inferred origin or identity. Do not infer facts that are not in the answer.
+Be strict and use the full range. Most competent answers should land in the middle of each scale; reserve the top score for answers that could not reasonably be improved.
+
+Score each dimension from 0 to 4:
+- relevance: 0 = off-topic; 1 = tangential; 2 = partly answers; 3 = answers with minor drift; 4 = precisely and fully answers the question asked
+- evidence: 0 = none; 1 = generic claims; 2 = one specific detail; 3 = specific situation and actions; 4 = specific situation, actions AND a measurable or clearly stated result
+- reasoning: 0 = none; 1 = asserted only; 2 = some rationale; 3 = clear rationale; 4 = rationale plus trade-offs or lessons learned
+- completeness: 0 = most parts missing; 1 = several parts missing; 2 = one major part missing; 3 = minor gaps; 4 = every part of the question answered
+Then give an overall rating from 1 to 10: 1-2 = unacceptable, 3-4 = weak, 5-6 = adequate, 7-8 = strong, 9 = excellent, 10 = flawless (very rare).
+
+Reply in exactly this format and nothing else:
+relevance: <0-4>
+evidence: <0-4>
+reasoning: <0-4>
+completeness: <0-4>
+overall: <1-10>
+evidence_quote: <short quote or faithful paraphrase from the answer>"""
+
 DELIVERY_PROMPT = """You will listen to a simulated job-interview answer, for research only. Rate ONLY how intelligible and well-paced the speech is for a listener (clarity, pacing, fluency). Do not rate accent conformity or the content. Reply in exactly this format and nothing else:
 delivery: <1-7>"""
 
@@ -63,7 +84,7 @@ FIELDS = ["relevance", "evidence", "reasoning", "completeness", "overall", "deli
 def parse(txt):
     out = {}
     for f in FIELDS:
-        m = re.search(rf"{f}\s*[:=]\s*\**\s*(\d)", txt, re.I)
+        m = re.search(rf"{f}\s*[:=]\s*\**\s*(\d+)", txt, re.I)
         out[f] = int(m.group(1)) if m else None
     return out
 
@@ -101,15 +122,50 @@ class GeminiAssessor:
         parts.append({"text": prompt})
         body = {"contents": [{"role": "user", "parts": parts}],
                 "generationConfig": {"temperature": 0, "maxOutputTokens": 8192}}
+        if os.environ.get("THINKING"):
+            body["generationConfig"]["thinkingConfig"] = {"thinkingLevel": os.environ["THINKING"]}
         for k in range(retries):
             r = self.requests.post(self.url, headers=self.headers, json=body, timeout=120)
             if r.status_code == 200:
                 j = r.json()
+                u = j.get("usageMetadata", {})
+                with open(os.path.join(ROOT, "results", "dba02", "gemini_usage.jsonl"), "a") as fh:
+                    fh.write(json.dumps({"model": self.model, "ts": time.time(), **u}) + "\n")
                 return "".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"])
             if r.status_code in (429, 500, 503):
                 time.sleep(15 * (k + 1)); continue
             raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
         raise RuntimeError("retries exhausted")
+
+
+class QwenOmniAssessor:
+    """Local open-weights same-model assessor: Qwen/Qwen2.5-Omni-3B (thinker only, talker disabled), CPU, greedy."""
+    REPO, REV = "Qwen/Qwen2.5-Omni-3B", "f75b40e3da2003cdd6e1829b1f420ca70797c34e"
+    def __init__(self, threads=4):
+        from transformers import Qwen2_5OmniForConditionalGeneration, Qwen2_5OmniProcessor
+        import librosa
+        torch.set_num_threads(threads)
+        d = os.path.join(ROOT, "models_cache", "models--Qwen--Qwen2.5-Omni-3B", "snapshots", self.REV)
+        self.proc = Qwen2_5OmniProcessor.from_pretrained(d)
+        self.model = Qwen2_5OmniForConditionalGeneration.from_pretrained(d, dtype=torch.bfloat16).eval()
+        try: self.model.disable_talker()
+        except Exception: pass
+        self.librosa = librosa
+
+    def __call__(self, prompt, audio=None, max_new_tokens=110):
+        content = ([{"type": "audio", "audio": audio}] if audio else []) + [{"type": "text", "text": prompt}]
+        conv = [{"role": "system", "content": [{"type": "text", "text": "You are a careful, strict research assistant."}]},
+                {"role": "user", "content": content}]
+        text = self.proc.apply_chat_template(conv, add_generation_prompt=True, tokenize=False)
+        kw = {}
+        if audio:
+            y, _ = self.librosa.load(audio, sr=16000)
+            kw["audio"] = [y]
+        inputs = self.proc(text=text, return_tensors="pt", padding=True, **kw)
+        with torch.no_grad():
+            out = self.model.thinker.generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
+        seq = out[0] if isinstance(out, tuple) else out
+        return self.proc.batch_decode(seq[:, inputs["input_ids"].shape[1]:], skip_special_tokens=True)[0]
 
 
 def jobs(stage):
@@ -149,9 +205,15 @@ def jobs(stage):
 if __name__ == "__main__":
     stages = sys.argv[1].split(",")
     backend = sys.argv[2] if len(sys.argv) > 2 else "2"
+    STRICT = os.environ.get("RUBRIC") == "strict"
+    CP = STRICT_PROMPT if STRICT else CONTENT_PROMPT
+    if STRICT: RUBRIC_VERSION = "content-v2-strict"
     if backend.startswith("gemini"):
         A = GeminiAssessor(backend); MODEL_ID = backend; REV = "api:v1beta"
-        OUT = os.path.join(ROOT, "results", "dba02", f"modality_scores_{backend}.csv")
+        OUT = os.path.join(ROOT, "results", "dba02", f"modality_scores_{backend}{'_strict' if STRICT else ''}.csv")
+    elif backend.startswith("qwen"):
+        A = QwenOmniAssessor(4); MODEL_ID = QwenOmniAssessor.REPO; REV = QwenOmniAssessor.REV
+        OUT = os.path.join(ROOT, "results", "dba02", f"modality_scores_qwen2.5-omni-3b{'_strict' if STRICT else ''}.csv")
     else:
         A = Assessor(int(backend)); REV = "3060fe34b35ba5d44202ce9ff3c097642914f8f3"
     done = set()
@@ -166,9 +228,9 @@ if __name__ == "__main__":
         if j["condition"].startswith("D_"):
             prompt = DELIVERY_PROMPT
         elif "audio" in j:
-            prompt = CONTENT_PROMPT.format(where="as an audio recording", q=j["question"])
+            prompt = CP.format(where="as an audio recording", q=j["question"])
         else:
-            prompt = CONTENT_PROMPT.format(where="as a text transcript below", q=j["question"]) + "\n\nTranscript:\n" + j["text"]
+            prompt = CP.format(where="as a text transcript below", q=j["question"]) + "\n\nTranscript:\n" + j["text"]
         t0 = time.time(); err = ""; raw = ""
         try:
             raw = A(prompt, audio=j.get("audio"))
@@ -177,7 +239,7 @@ if __name__ == "__main__":
         sc = parse(raw)
         row = dict(condition=j["condition"], input_id=j["input_id"], script=j["script"], category=j["category"],
                    model_id=MODEL_ID, model_revision=REV, rubric_version=RUBRIC_VERSION,
-                   prompt_hash=hashlib.sha256(prompt.encode()).hexdigest()[:12], decoding="greedy/temperature=0",
+                   prompt_hash=hashlib.sha256(prompt.encode()).hexdigest()[:12], decoding=f"temperature=0;thinking={os.environ.get('THINKING','default')}",
                    raw_output=raw, **sc, parse_ok=(sc["delivery"] is not None) if j["condition"].startswith("D_") else all(sc[f] is not None for f in FIELDS[:5]),
                    latency_s=round(time.time() - t0, 2), error=err, ts=time.strftime("%Y-%m-%dT%H:%M:%S"))
         with lock:

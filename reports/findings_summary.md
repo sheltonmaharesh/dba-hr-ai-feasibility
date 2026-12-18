@@ -29,7 +29,7 @@ Other results:
 - Published Srivastava et al. ratings, re-analysed per voice, show delivery penalties but no content gap after correction.
 - A third model could not be run on the free tier. Gemini 3 Flash allows 20 calls/day. Gemini 3.8 Flash takes about 100 s per call. Omni and Gemini 4 models have zero free quota.
 
-**What this means:** the 0.4-point audio penalty is real for one model but does not replicate in a second. Whether audio-based scoring disadvantages accented speakers is model-dependent, so the dissertation should test several models and treat the model as a factor. Ceiling effects must be handled, for example with a stricter rubric or the sub-score total. Synthetic voices limit external validity. Walsh must confirm that model outputs count as secondary data.
+**What this meant before the multi-model update below:** the 0.4-point audio penalty was real for one model but did not replicate in a second. Whether audio-based scoring disadvantages accented speakers is model-dependent, so the dissertation should test several models and treat the model as a factor. Ceiling effects must be handled, for example with a stricter rubric or the sub-score total. Synthetic voices limit external validity. Walsh must confirm that model outputs count as secondary data.
 
 ## DBA-03 (alternative)
 - A keyword ATS (applicant tracking system) screen reproduced the paper exactly: 97/163 qualified CVs passed, and 104/128 keyword-stuffed CVs (81%) were shortlisted.
@@ -69,3 +69,35 @@ Other results:
 - Significance is 3 sentences, each cited, addressing scholars, human resource managers, and policymakers and developers.
 - There are 7 distinct peer-reviewed sources (2020-2026), with no abbreviations in the statements.
 - Points to raise with the mentor: (1) whether "U.S. organizations" is an acceptable boundary when the data are synthetic speech; (2) whether "assessor model" should be named as a third IV; (3) Walsh confirmation that model-generated scores are acceptable secondary data.
+
+
+## Multi-model update (18 Dec 2026, later): stricter rubric and 4 Gemini models
+A stricter rubric (anchored 1-10 overall, top score reserved as rare) was added to remove the ceiling effect. It was run on four Gemini models using Shelton's paid key (about 2.1M input tokens in total, a few euros). The local open model Qwen2.5-Omni-3B was also tried but failed the validity check: it rated wrong-question answers 6.4/10. Like Voxtral, it was excluded.
+
+Gap columns are audio (A_) and transcript (B_) score gaps vs American voices; * = Holm p < .05.
+
+| Run                             |   Wrong-question mean |   Reference mean |   Audio at top score |   sd_A | A_Bri   | A_Chi   | A_Ind   | A_Nig   |   Audio omnibus p |   B_Bri |   B_Chi |   B_Ind |   B_Nig |   Transcript omnibus p |   Audio-minus-transcript p |
+|:--------------------------------|----------------------:|-----------------:|---------------------:|-------:|:--------|:--------|:--------|:--------|------------------:|--------:|--------:|--------:|--------:|-----------------------:|---------------------------:|
+| 3.5 Flash-Lite, original rubric |                  2.12 |             6.12 |                 0.58 |   1.18 | -0.08   | -0.38*  | -0.42*  | -0.42*  |             0.002 |   -0.17 |   -0.06 |   -0.04 |   -0.06 |                  0.474 |                      0     |
+| 3.1 Flash-Lite, original rubric |                  2.25 |             5.62 |                 0.74 |   0.99 | +0.01   | -0.10   | -0.06   | -0.02   |             0.278 |    0.02 |    0.04 |   -0.03 |   -0.04 |                  0.895 |                      0.155 |
+| 3.5-flash-lite, strict rubric   |                  3.08 |             7.88 |                 0.03 |   1.24 | +0.10   | -0.08   | -0.31   | +0.08   |             0.13  |   -0.06 |   -0.02 |   -0.25 |   -0.33 |                  0.169 |                      0.195 |
+| 3.1-flash-lite, strict rubric   |                  3.21 |             7.38 |                 0.33 |   1.51 | -0.27*  | -0.44*  | -0.35*  | -0.33*  |             0.022 |    0.08 |    0.06 |    0.04 |    0.02 |                  0.881 |                      0.01  |
+| 3.5-flash, strict rubric        |                  2.25 |             7.25 |                 0    |   1.41 | +0.10   | +0.17*  | +0.33*  | +0.23*  |             0     |   -0.17 |    0    |    0    |   -0.06 |                  0.318 |                      0.016 |
+| 3.8-flash, strict rubric        |                  1.88 |             6.12 |                 0    |   1.55 | -0.02   | +0.04   | -0.04   | -0.02   |             0.889 |    0.21 |    0.12 |    0    |   -0.04 |                  0.02  |                      0.068 |
+
+Figure: `results/figures/dba02_cross_model_gaps.png`
+
+**What the six runs say**
+1. **The transcript route is consistently accent-neutral.** No transcript gap is significant after Holm correction in any of the 6 runs.
+2. **The audio route produces accent gaps in 3 of 6 runs.** The size is 0.2-0.45 points, about 0.2-0.3 SD.
+   - 3.5 Flash-Lite (original rubric) and 3.1 Flash-Lite (strict rubric) **penalise** non-American voices by 0.27-0.44 points.
+   - 3.5 Flash (strict) gives them a **bonus** of 0.17-0.33 points.
+   - 3.8 Flash shows nothing.
+3. **The effect depends on the rubric.** 3.1 Flash-Lite showed no gap when 74% of its audio scores hit the ceiling. Once the ceiling was removed, a penalty against all four non-American accents appeared. 3.5 Flash-Lite's penalty went the other way: it shrank and lost significance under the strict rubric.
+4. **The effect on decisions is small.** At a simulated "advance if 7+" cut-off, 3.1 Flash-Lite (strict) advances 41/48 American answers vs 37-39/48 for the other accents. Every answer had identical words.
+
+**Interpretation:** scoring audio directly brings in accent effects that vary by model and rubric, and that run in both directions. Scoring transcripts did not. This supports a dissertation that tests input modality × accent across several models, with a pre-registered rubric. It is a measurement and governance question for HR, not a claim that "all AI is biased".
+Caveats:
+- Six runs tested on one dataset invite forking-paths concerns. The dissertation needs a pre-registered analysis plan.
+- The voices are synthetic.
+- n = 8 voices per accent.

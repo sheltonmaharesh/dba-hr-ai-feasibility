@@ -44,7 +44,7 @@ Further findings:
 - Local Voxtral Mini 3B failed validity.
 - A third Gemini model was blocked by free-tier quotas. A paid run would cost a few US dollars.
 
-**Interpretation:** the audio-only accent penalty appears in one model but not in another. The research question is therefore whether and when audio-capable models penalise accents, not proof that they do. The dissertation should include several models (assessor model as a factor or blocking variable), address ceiling effects, and acknowledge that the voices are synthetic.
+**Interpretation (first two runs; see the multi-model update below):** the audio-only accent penalty appeared in one model but not in another. The research question is therefore whether and when audio-capable models penalise accents, not proof that they do. The dissertation should include several models (assessor model as a factor or blocking variable), address ceiling effects, and acknowledge that the voices are synthetic.
 
 ## Current PPS Draft 1
 **GPS:** The general problem is that organizations using artificial intelligence to screen candidates' spoken job-interview responses lack validated evidence of whether these tools judge what candidates say or how they sound, because accent-related speech differences can alter automated assessments, resulting in unfair candidate evaluations and legal and reputational risk for employers (Hunkenschroer & Lütge, 2022; Koenecke et al., 2020; Srivastava et al., 2026).
@@ -72,3 +72,35 @@ Further findings:
 
 ## Backup topic (DBA-03), in case DBA-02 is rejected
 On a public Zenodo benchmark (vendor-authored), an ATS-style keyword screen shortlisted 81% of keyword-stuffed CVs (104/128). An evidence-linked rule cut that to 18% while passing more qualified CVs (107 vs 97 of 163; McNemar p = .03). Hidden white text raised TF-IDF ranks in 100% of cases.
+
+
+## Multi-model update (18 Dec 2026, later): stricter rubric and 4 Gemini models
+A stricter rubric (anchored 1-10 overall, top score reserved as rare) was added to remove the ceiling effect. It was run on four Gemini models using Shelton's paid key (about 2.1M input tokens in total, a few euros). The local open model Qwen2.5-Omni-3B was also tried but failed the validity check: it rated wrong-question answers 6.4/10. Like Voxtral, it was excluded.
+
+Gap columns are audio (A_) and transcript (B_) score gaps vs American voices; * = Holm p < .05.
+
+| Run                             |   Wrong-question mean |   Reference mean |   Audio at top score |   sd_A | A_Bri   | A_Chi   | A_Ind   | A_Nig   |   Audio omnibus p |   B_Bri |   B_Chi |   B_Ind |   B_Nig |   Transcript omnibus p |   Audio-minus-transcript p |
+|:--------------------------------|----------------------:|-----------------:|---------------------:|-------:|:--------|:--------|:--------|:--------|------------------:|--------:|--------:|--------:|--------:|-----------------------:|---------------------------:|
+| 3.5 Flash-Lite, original rubric |                  2.12 |             6.12 |                 0.58 |   1.18 | -0.08   | -0.38*  | -0.42*  | -0.42*  |             0.002 |   -0.17 |   -0.06 |   -0.04 |   -0.06 |                  0.474 |                      0     |
+| 3.1 Flash-Lite, original rubric |                  2.25 |             5.62 |                 0.74 |   0.99 | +0.01   | -0.10   | -0.06   | -0.02   |             0.278 |    0.02 |    0.04 |   -0.03 |   -0.04 |                  0.895 |                      0.155 |
+| 3.5-flash-lite, strict rubric   |                  3.08 |             7.88 |                 0.03 |   1.24 | +0.10   | -0.08   | -0.31   | +0.08   |             0.13  |   -0.06 |   -0.02 |   -0.25 |   -0.33 |                  0.169 |                      0.195 |
+| 3.1-flash-lite, strict rubric   |                  3.21 |             7.38 |                 0.33 |   1.51 | -0.27*  | -0.44*  | -0.35*  | -0.33*  |             0.022 |    0.08 |    0.06 |    0.04 |    0.02 |                  0.881 |                      0.01  |
+| 3.5-flash, strict rubric        |                  2.25 |             7.25 |                 0    |   1.41 | +0.10   | +0.17*  | +0.33*  | +0.23*  |             0     |   -0.17 |    0    |    0    |   -0.06 |                  0.318 |                      0.016 |
+| 3.8-flash, strict rubric        |                  1.88 |             6.12 |                 0    |   1.55 | -0.02   | +0.04   | -0.04   | -0.02   |             0.889 |    0.21 |    0.12 |    0    |   -0.04 |                  0.02  |                      0.068 |
+
+Figure: `results/figures/dba02_cross_model_gaps.png`
+
+**What the six runs say**
+1. **The transcript route is consistently accent-neutral.** No transcript gap is significant after Holm correction in any of the 6 runs.
+2. **The audio route produces accent gaps in 3 of 6 runs.** The size is 0.2-0.45 points, about 0.2-0.3 SD.
+   - 3.5 Flash-Lite (original rubric) and 3.1 Flash-Lite (strict rubric) **penalise** non-American voices by 0.27-0.44 points.
+   - 3.5 Flash (strict) gives them a **bonus** of 0.17-0.33 points.
+   - 3.8 Flash shows nothing.
+3. **The effect depends on the rubric.** 3.1 Flash-Lite showed no gap when 74% of its audio scores hit the ceiling. Once the ceiling was removed, a penalty against all four non-American accents appeared. 3.5 Flash-Lite's penalty went the other way: it shrank and lost significance under the strict rubric.
+4. **The effect on decisions is small.** At a simulated "advance if 7+" cut-off, 3.1 Flash-Lite (strict) advances 41/48 American answers vs 37-39/48 for the other accents. Every answer had identical words.
+
+**Interpretation:** scoring audio directly brings in accent effects that vary by model and rubric, and that run in both directions. Scoring transcripts did not. This supports a dissertation that tests input modality × accent across several models, with a pre-registered rubric. It is a measurement and governance question for HR, not a claim that "all AI is biased".
+Caveats:
+- Six runs tested on one dataset invite forking-paths concerns. The dissertation needs a pre-registered analysis plan.
+- The voices are synthetic.
+- n = 8 voices per accent.
