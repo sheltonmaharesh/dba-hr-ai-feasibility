@@ -63,14 +63,19 @@ Other results:
 - Tippins, N. T., Oswald, F. L., & McPhail, S. M. (2021). Scientific, legal, and ethical concerns about AI-based personnel selection tools: A call to action. *Personnel Assessment and Decisions, 7*(2), Article 1. https://doi.org/10.25035/pad.2021.02.001
 
 ### Rubric self-check
-- GPS, SPS and Purpose are one sentence each and start with the required words.
-- GPS names who is affected (organizations and candidates), what is wrong (no validated evidence on content vs accent), and the consequence (unfair evaluations, legal and reputational risk).
-- The SPS mirrors the GPS word for word and adds a boundary: U.S. organizations, audio-capable large language models, recorded behavioral interview responses.
-- The Purpose names the method and design (quantitative experimental) and uses the verb "determine".
-- Purpose IVs: input modality and speaker accent. Purpose DVs: content scores and simulated advancement decisions. Baseline: reference transcript.
-- Significance is 3 sentences, each cited, addressing scholars, human resource managers, and policymakers and developers.
-- There are 7 distinct peer-reviewed sources (2020-2026), with no abbreviations in the statements.
-- Points to raise with the mentor: (1) whether "U.S. organizations" is an acceptable boundary when the data are synthetic speech; (2) whether "assessor model" should be named as a third IV; (3) Walsh confirmation that model-generated scores are acceptable secondary data.
+- GPS, SPS and Purpose are one sentence each, and each starts with the required words.
+- **GPS:** says who is affected (employers using artificial intelligence-assisted recruitment), what is wrong (accent-related disparities in audio-based assessments) and the consequence (less reliable screening). It has 3 citations.
+- **SPS:** repeats the GPS word for word and narrows only the context, to English-language job interviews. It has 3 citations.
+- **Purpose:** names the method and design (quantitative experimental) and uses the verb "determine".
+  - Independent variables: assessment modality (audio vs transcript) and accent group.
+  - Dependent variable: candidate assessment scores.
+  - The transcript-based assessment is the comparison condition.
+- **Significance:** 3 sentences, each with 2 citations. It covers 3 beneficiary groups: research, employers and human resource leaders, and AI governance professionals.
+- **Sources:** 7 distinct peer-reviewed sources from 2020-2026. "AI" is spelled out as "artificial intelligence", following the Walsh guidance to avoid abbreviations.
+- **Points to raise with the mentor:**
+  1. Whether "representative of English-language job interviews" holds for the data. A gated real-human interview corpus is requested; synthetic voices serve as replication.
+  2. Whether the assessor model should be named as a third independent variable.
+  3. Walsh's confirmation that model-generated scores count as secondary data.
 
 
 ## Multi-model update (18 Dec 2026, later): stricter rubric and 4 Gemini models
