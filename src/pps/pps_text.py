@@ -1,25 +1,22 @@
-GPS = ("The general problem is that organizations using artificial intelligence to screen candidates' spoken job-interview "
-       "responses lack validated evidence of whether these tools judge what candidates say or how they sound, because "
-       "accent-related speech differences can alter automated assessments, resulting in unfair candidate evaluations and "
-       "legal and reputational risk for employers (Hunkenschroer & Lütge, 2022; Koenecke et al., 2020; Srivastava et al., 2026).")
-SPS = ("The specific problem is that U.S. organizations using audio-capable large language models to score recorded behavioral "
-       "job-interview responses lack validated evidence of whether these tools judge what candidates say or how they sound, "
-       "because accent-related speech differences can alter automated assessments, resulting in unfair candidate evaluations "
-       "and legal and reputational risk for employers (Bokkahalli Satish et al., 2026; Srivastava et al., 2026; Tippins et al., 2021).")
-PURPOSE = ("The purpose of this quantitative experimental study is to determine whether input modality (original audio and "
-           "automatic speech recognition transcript, compared against a reference-transcript baseline) and speaker accent "
-           "(American, British, Chinese, Indian, and Nigerian English) affect the content scores and simulated advancement "
-           "decisions that audio-capable large language models assign to identical recorded behavioral job-interview "
-           "responses in the context of U.S. organizational hiring.")
+TITLE = "Accent-Related Disparities in Artificial Intelligence-Assisted Recruitment: An Experimental Comparison of Audio-Based and Transcript-Based Candidate Assessments"
+GPS = ("The general problem is that employers using artificial intelligence-assisted recruitment face accent-related disparities in "
+       "audio-based candidate assessments, potentially undermining the reliability of candidate screening "
+       "(Hunkenschroer & Lütge, 2022; Koenecke et al., 2020; Srivastava et al., 2026).")
+SPS = ("The specific problem is that employers using artificial intelligence-assisted recruitment for English-language job interviews "
+       "face accent-related disparities in audio-based candidate assessments, potentially undermining the reliability of candidate "
+       "screening (Bokkahalli Satish et al., 2026; Srivastava et al., 2026; Tippins et al., 2021).")
+PURPOSE = ("The purpose of this quantitative experimental study is to determine whether differences in candidate assessment scores "
+           "between audio-based and transcript-based assessments vary across accent groups using publicly available secondary speech "
+           "data representative of English-language job interviews for employers using artificial intelligence-assisted recruitment.")
 SIG = [
- ("The significance of this study to human resource scholarship is that it contributes a same-model, content-controlled "
-  "comparison of audio and transcript scoring that separates accent effects on how a response sounds from effects on what "
-  "it says, a comparison not reported in prior accent-bias studies (Bokkahalli Satish et al., 2026; Srivastava et al., 2026)."),
- ("The findings may help human resource leaders and talent-acquisition managers decide whether candidates should be scored "
-  "from audio or from transcripts and how to audit vendor screening tools before deployment (Hickman et al., 2022; "
-  "Raghavan et al., 2020)."),
- ("The study may also inform policymakers, employment-law practitioners, and artificial intelligence developers seeking "
-  "evidence-based fairness standards for automated personnel selection (Hunkenschroer & Lütge, 2022; Tippins et al., 2021)."),
+ ("The significance of the study lies in providing empirical evidence on whether assessment modality contributes to accent-related "
+  "disparities in artificial intelligence-assisted candidate assessments for English-language job interviews "
+  "(Bokkahalli Satish et al., 2026; Srivastava et al., 2026)."),
+ ("The findings could inform employers and human resource leaders in selecting appropriate assessment modalities to support more "
+  "consistent candidate screening (Hickman et al., 2022; Raghavan et al., 2020)."),
+ ("The study could also guide artificial intelligence governance professionals in establishing auditing and monitoring practices "
+  "to identify accent-related assessment disparities in artificial intelligence-assisted recruitment "
+  "(Hunkenschroer & Lütge, 2022; Tippins et al., 2021)."),
 ]
 REFS = [
  ("Bokkahalli Satish, S. H., Minixhofer, C., Teleki, M., Caverlee, J., Klejch, O., Bell, P., Henter, G. E., & Székely, É. (2026). ",
