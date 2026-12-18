@@ -5,7 +5,7 @@ from docx.shared import Pt, Inches
 d=Document(); st=d.styles['Normal']; st.font.name='Times New Roman'; st.font.size=Pt(12)
 for s in d.sections: s.left_margin=s.right_margin=Inches(1)
 d.add_heading('Dissertation Problem, Purpose and Significance (PPS)',1)
-d.add_paragraph('Shelton Sundersingh · Walsh College, Doctor of Business Administration · Student ID 0292777 · 18 December 2026')
+d.add_paragraph('Shelton Maharesh Sundersingh · Walsh College, Doctor of Business Administration · Student ID 0292777 · 18 December 2026')
 p=d.add_paragraph(); p.add_run('Proposed title: ').bold=True; p.add_run(TITLE)
 for h,t in [('1. General Problem Statement',GPS),('2. Specific Problem Statement',SPS),('3. Purpose Statement',PURPOSE),('4. Significance of the Study',' '.join(SIG))]:
     d.add_heading(h,2); d.add_paragraph(t)

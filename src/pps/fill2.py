@@ -34,7 +34,7 @@ def refill(tf, items, size):
         body.append(np_)
 # slide 1: only the values after the labels
 tf=shape(S[0],'Google Shape;139;p1').text_frame
-tf.paragraphs[0].runs[0].text='Name: Shelton Sundersingh'
+tf.paragraphs[0].runs[0].text='Name: Shelton Maharesh Sundersingh'
 tf.paragraphs[1].runs[0].text='Walsh Student ID: 0292777'
 refill(shape(S[1],'Google Shape;148;p2').text_frame, [[(GPS,False)],None,[(SPS,False)]], SIZES['p2'])
 refill(shape(S[2],'Google Shape;160;p3').text_frame, [[(PURPOSE,False)]], SIZES['p3'])
