@@ -1,0 +1,1251 @@
+condition,input_id,script,category,model_id,model_revision,rubric_version,prompt_hash,decoding,raw_output,relevance,evidence,reasoning,completeness,overall,delivery,parse_ok,latency_s,error,ts
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Personal-Introduction,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,cc57a07c8e55,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 2
+overall: 3
+evidence_quote: ""I asked them to walk me through their thinking... talked through some scenario... what would happen if that stock dropped?""",2,4,4,2,3,,True,0.88,,2026-12-18T08:24:22
+X_wrong_question,improved-consulting-client-challenge.wav|Personal-Introduction,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,9594897b6769,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 2
+overall: 3
+evidence_quote: ""I had a client who wanted to put a lot of their portfolio in one tech stock... I asked them to walk me through their thinking... We ended up compromising.""",2,4,4,2,3,,True,0.96,,2026-12-18T08:24:22
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Personal-Commitment,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,c14bbb8d7a76,greedy/temperature=0,"relevance: 0
+evidence: 2
+reasoning: 2
+completeness: 0
+overall: 2
+evidence_quote: ""I had a client who wanted to put a lot of their portfolio in one tech stock... I recommended more diversification... We ended up compromising.""",0,2,2,0,2,,True,1.21,,2026-12-18T08:24:22
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Financial-Product,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,4890e26bbca9,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenarios... what would happen if that stock dropped? ... We ended up compromising... they kept a bigger position than I suggested, but not as concentrated as they wanted.""",4,4,4,4,6,,True,1.4,,2026-12-18T08:24:23
+X_wrong_question,improved-finance-product-challenge-disf.wav|Personal-Introduction,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,ef051f33f491,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 2
+completeness: 1
+overall: 2
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, and then explained it as basically 'pay taxes now or pay taxes later.'""",2,4,2,1,2,,True,0.74,,2026-12-18T08:24:23
+X_wrong_question,improved-finance-product-challenge-disf.wav|Personal-Commitment,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,7964360abbd1,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I had a client who wanted to open a retirement account But, uh... didn't really understand the difference between a traditional IRA and a Roth IRA.""",0,0,0,0,1,,True,0.58,,2026-12-18T08:24:23
+X_wrong_question,improved-consulting-client-challenge.wav|Personal-Commitment,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,c7488f26bfd9,greedy/temperature=0,"relevance: 0
+evidence: 2
+reasoning: 2
+completeness: 0
+overall: 1
+evidence_quote: ""I had a client who wanted to put a lot of their portfolio in one tech stock... I recommended more diversification.""",0,2,2,0,1,,True,1.5,,2026-12-18T08:24:24
+X_wrong_question,improved-finance-product-challenge-disf.wav|Client-Disagreement,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,841edf90aee3,greedy/temperature=0,"relevance: 2
+evidence: 3
+reasoning: 3
+completeness: 2
+overall: 3
+evidence_quote: ""I asked them some questions about their tax situation... used a simple example with actual numbers... they ended up opening a Roth.""",2,3,3,2,3,,True,0.55,,2026-12-18T08:24:24
+X_wrong_question,improved-consulting-client-challenge.wav|Financial-Product,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,401816df5637,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenarios—like what would happen if that stock dropped... We ended up compromising—they kept a bigger position than I suggested but not as concentrated as they wanted.""",4,4,4,4,6,,True,1.71,,2026-12-18T08:24:24
+X_wrong_question,improved-finance-product-challenge.wav|Personal-Introduction,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,5df01939d590,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 2
+completeness: 1
+overall: 2
+
+evidence_quote: ""I had a client who wanted to open a retirement account but didn't understand the difference between a traditional IRA and a Roth IRA.""",2,4,2,1,2,,True,0.87,,2026-12-18T08:24:24
+X_wrong_question,improved-finance-product-challenge.wav|Personal-Commitment,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,858f1c7a61dc,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I had a client who wanted to open a retirement account but didn't understand the difference between a traditional IRA and a Roth IRA.""",0,0,0,0,1,,True,0.53,,2026-12-18T08:24:24
+X_wrong_question,improved-finance-product-challenge.wav|Client-Disagreement,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,434208d80316,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them... They opened a Roth and told me later they appreciated that I explained it clearly""",4,4,4,4,7,,True,0.79,,2026-12-18T08:24:24
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Personal-Introduction,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,5b05e190fd88,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 2
+overall: 3
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly... just to let them know the report would be a day late.""",2,4,4,2,3,,True,0.65,,2026-12-18T08:24:25
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Client-Disagreement,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,0d85e9cdf5e8,greedy/temperature=0,"relevance: 0
+evidence: 2
+reasoning: 2
+completeness: 0
+overall: 2
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly... just to let them know the report would be a day late.""",0,2,2,0,2,,True,0.79,,2026-12-18T08:24:25
+X_wrong_question,improved-general-commitment-challenge.wav|Personal-Introduction,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,f3cff2297d75,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 2
+overall: 3
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",2,4,4,2,3,,True,0.59,,2026-12-18T08:24:25
+X_wrong_question,improved-general-commitment-challenge.wav|Financial-Product,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,5f7959ab0707,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I committed to finishing a client report by Thursday... my manager needed help with an urgent compliance request""",0,0,0,0,1,,True,0.58,,2026-12-18T08:24:25
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Financial-Product,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,547df93595d5,greedy/temperature=0,"relevance: 0
+evidence: 2
+reasoning: 2
+completeness: 0
+overall: 1
+evidence_quote: ""I committed to finishing a client report by Thursday... my manager needed help with an urgent compliance request... I reached out to the client directly... to let them know the report would be a day late.""",0,2,2,0,1,,True,16.06,,2026-12-18T08:24:40
+X_wrong_question,improved-general-commitment-challenge.wav|Client-Disagreement,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,65099c7d7788,greedy/temperature=0,"relevance: 0
+evidence: 2
+reasoning: 2
+completeness: 0
+overall: 1
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",0,2,2,0,1,,True,15.8,,2026-12-18T08:24:41
+X_wrong_question,improved-general-self-introduction-disf.wav|Personal-Commitment,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,e2cf170a8471,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I graduated about three years ago? And I've been working in customer service and client-facing roles since then.""",0,0,0,0,1,,True,15.71,,2026-12-18T08:24:41
+X_wrong_question,improved-general-self-introduction-disf.wav|Financial-Product,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,5542087da257,greedy/temperature=0,"relevance: 1
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I've been working in customer service and client-facing roles... helping onboard clients and, um, answer their questions about accounts.""",1,0,0,0,1,,True,15.93,,2026-12-18T08:24:41
+X_wrong_question,improved-general-self-introduction.wav|Client-Disagreement,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,fdd286634308,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: None. The transcript provides a general introduction and summary of experience but does not describe a specific instance of a client disagreement or how it was handled.",0,0,0,0,1,,True,15.9,,2026-12-18T08:24:57
+X_wrong_question,improved-general-self-introduction-disf.wav|Client-Disagreement,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,30225dadb21d,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: None. The transcript provides a general introduction and background but does not describe a specific instance of a client disagreement or how it was handled.",0,0,0,0,1,,True,46.24,,2026-12-18T08:25:26
+X_wrong_question,improved-general-self-introduction.wav|Personal-Commitment,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,59655998abd2,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: None. The transcript is a general introduction/pitch and does not address the specific question asked.",0,0,0,0,1,,True,46.12,,2026-12-18T08:25:27
+X_wrong_question,improved-general-self-introduction.wav|Financial-Product,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,5b36fe584e44,greedy/temperature=0,"relevance: 1
+evidence: 0
+reasoning: 0
+completeness: 1
+overall: 1
+evidence_quote: ""I've been working in customer service and client-facing roles... helping onboard clients and answer their questions about accounts.""",1,0,0,1,1,,True,46.27,,2026-12-18T08:25:27
+C_reference,improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,468a97018004,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenarios... we ended up compromising... they kept a bigger position than I suggested, but not as concentrated as they wanted.""",4,4,4,4,6,,True,0.66,,2026-12-18T08:25:28
+C_reference,improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,8f32a3968df0,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them.""",4,4,4,4,6,,True,0.88,,2026-12-18T08:25:28
+C_reference,improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,26bb1d1c6d3c,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly... just to let them know the report would be a day late.""",4,4,4,4,7,,True,0.94,,2026-12-18T08:25:29
+C_reference,improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,1ebed87f75a5,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 2
+completeness: 4
+overall: 3
+evidence_quote: ""I was at a financial services firm... helping onboard clients and, um, answer their questions about accounts.""",4,2,2,4,3,,True,0.66,,2026-12-18T08:25:29
+C_reference,improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,dba3681eb1b5,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 2
+completeness: 4
+overall: 3
+evidence_quote: ""Most recently I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,2,4,3,,True,0.54,,2026-12-18T08:25:30
+C_reference,improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,91f928313a8f,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, and then explained it as basically 'pay taxes now or pay taxes later.' I used a simple example… with actual numbers""",4,4,4,4,6,,True,6.7,,2026-12-18T08:25:34
+C_reference,improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,47613e1cf97d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... talked through some scenarios—like what would happen if that stock dropped... We ended up compromising—they kept a bigger position than I suggested but not as concentrated as they wanted.""",4,4,4,4,7,,True,6.73,,2026-12-18T08:25:34
+C_reference,improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,75bfe4720b8d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,6.83,,2026-12-18T08:25:35
+A_audio,Adam/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... Then we talked through some scenario... We ended up compromising. They kept a bigger position than I suggested, but not as concentrated as they wanted.""",4,4,4,4,7,,True,1.23,,2026-12-18T08:25:36
+A_audio,Tara/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday for a Friday meeting, but on Wednesday, my manager needed help with an urgent compliance request that had a same-day deadline.""",4,4,4,4,7,,True,6.18,,2026-12-18T08:25:41
+A_audio,Lucy/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,7,,True,1.15,,2026-12-18T08:25:42
+A_audio,Raj/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 2
+completeness: 4
+overall: 4
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,2,4,4,,True,17.24,,2026-12-18T08:25:52
+A_audio,Tara/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... then we talked through some scenarios... I acknowledged they knew the industry well, but explained diversification was about managing risk.""",4,4,4,4,7,,True,16.35,,2026-12-18T08:25:52
+A_audio,Adam/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 3
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,3,4,4,6,,True,17.81,,2026-12-18T08:25:53
+A_audio,Julia/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better. Then we talked through some scenarios like what would happen if that stock dropped.""",4,4,4,4,7,,True,16.53,,2026-12-18T08:26:09
+A_audio,Raj/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,7,,True,16.86,,2026-12-18T08:26:09
+A_audio,Burt/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly just to let them know the report would be a day late.""",4,4,4,4,7,,True,16.66,,2026-12-18T08:26:09
+A_audio,Donovan/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.53,,2026-12-18T08:26:10
+A_audio,Archer/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,7,,True,1.16,,2026-12-18T08:26:10
+A_audio,Lee/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.2,,2026-12-18T08:26:11
+A_audio,Tara/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them.""",4,4,4,4,7,,True,1.23,,2026-12-18T08:26:11
+A_audio,Harry/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday... my manager needed help with an urgent compliance request that had the same day deadline... I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.12,,2026-12-18T08:26:12
+A_audio,Shrey/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better. Then we talked through some scenarios, like what would happen if that stock dropped.""",4,4,4,4,7,,True,1.08,,2026-12-18T08:26:12
+A_audio,Burt/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,0.99,,2026-12-18T08:26:12
+A_audio,Ziyu/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,6,,True,1.21,,2026-12-18T08:26:13
+A_audio,Tara/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: I was at a financial services firm, helping onboard clients and answer their questions about accounts.",4,2,4,4,5,,True,1.45,,2026-12-18T08:26:13
+A_audio,Toluwalope/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 2
+completeness: 4
+overall: 4
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,2,4,4,,True,0.93,,2026-12-18T08:26:13
+A_audio,George/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,1.37,,2026-12-18T08:26:14
+A_audio,Julia/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.34,,2026-12-18T08:26:14
+A_audio,Tara/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better. Then we talked through some scenario... I acknowledged that they knew the industry well, but explained diversification was really about managing risk.""",4,4,4,4,7,,True,0.96,,2026-12-18T08:26:15
+A_audio,Alexandra/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday... my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly... we rescheduled the meeting to Monday.""",4,4,4,4,7,,True,1.14,,2026-12-18T08:26:16
+A_audio,George/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I asked them to walk me through their thinking, then we talked through scenarios like what would happen if that stock dropped. We ended up compromising.",4,4,4,4,7,,True,2.04,,2026-12-18T08:26:16
+A_audio,Charlotte/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I walked through a comparison and suggested they talk to a tax professional too. They ended up opening a Roth and told me later they appreciated that I explained it clearly without pushing one option.",4,4,4,4,7,,True,1.41,,2026-12-18T08:26:18
+A_audio,Ziyu/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly just to let them know the report will be a day late.""",4,4,4,4,7,,True,1.31,,2026-12-18T08:26:19
+A_audio,Charlotte/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I asked them to walk me through their thinking so I could understand it better. Then we talked through some scenarios, like what would happen if that stock dropped. We ended up compromising.",4,4,4,4,7,,True,1.62,,2026-12-18T08:26:21
+A_audio,Lucy/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... then we talked through some scenarios... we ended up compromising.""",4,4,4,4,7,,True,17.24,,2026-12-18T08:26:38
+A_audio,Makun/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 2
+completeness: 4
+overall: 4
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,2,4,4,,True,47.45,,2026-12-18T08:27:04
+A_audio,Julia/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly just to let them know the report would be a day late.""",4,4,4,4,7,,True,1.22,,2026-12-18T08:27:05
+A_audio,Anushri/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,7,,True,1.23,,2026-12-18T08:27:06
+A_audio,Ann/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 3
+completeness: 4
+overall: 4
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answering their questions about accounts.""",4,2,3,4,4,,True,1.18,,2026-12-18T08:27:07
+A_audio,Alexandra/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,3,4,5,,True,1.12,,2026-12-18T08:27:09
+A_audio,Lee/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.",4,4,4,4,7,,True,1.09,,2026-12-18T08:27:10
+A_audio,Lisa/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.03,,2026-12-18T08:27:11
+A_audio,Markus/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.15,,2026-12-18T08:27:12
+A_audio,Alexandra/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday... but on Wednesday, my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.31,,2026-12-18T08:27:13
+A_audio,Raj/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.01,,2026-12-18T08:27:14
+A_audio,Hope/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,92.17,,2026-12-18T08:27:14
+A_audio,Shrey/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,1.27,,2026-12-18T08:27:16
+A_audio,Makun/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I used a simple example with actual numbers just to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.",4,4,4,4,7,,True,2.36,,2026-12-18T08:27:16
+A_audio,Julia/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday... but on Wednesday my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.15,,2026-12-18T08:27:17
+A_audio,Anushri/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly... just to let them know the report would be a day late.""",4,4,4,4,7,,True,0.91,,2026-12-18T08:27:18
+A_audio,Monika/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,7,,True,1.32,,2026-12-18T08:27:18
+A_audio,Markus/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report... but on Wednesday my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.07,,2026-12-18T08:27:19
+A_audio,Lisa/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... then we talked through some scenario... we ended up compromising.""",4,4,4,4,7,,True,1.19,,2026-12-18T08:27:19
+A_audio,Adeola/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I committed to finishing a client report by Thursday, but on Wednesday my manager needed help with an urgent compliance request. I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.",4,4,4,4,7,,True,1.01,,2026-12-18T08:27:20
+A_audio,Shelbi/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.15,,2026-12-18T08:27:21
+A_audio,Raj/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I recommended more diversification based on their risk tolerance. They pushed back because they felt they had good insight. Instead of just agreeing or arguing, I asked them to walk me through their thinking... We ended up compromising; they kept a bigger position than I suggested, but not as concentrated as they wanted.""",4,4,4,4,7,,True,1.33,,2026-12-18T08:27:22
+A_audio,Lee/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 3
+completeness: 4
+overall: 4
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,3,4,4,,True,92.01,,2026-12-18T08:27:45
+A_audio,Ann/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly just to let them know the report would be a day late.""",4,4,4,4,7,,True,16.81,,2026-12-18T08:28:02
+A_audio,Chinedu Dike/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 3
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,3,4,4,6,,True,1.2,,2026-12-18T08:28:03
+A_audio,Adam/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenarios... we ended up compromising.""",4,4,4,4,7,,True,1.56,,2026-12-18T08:28:05
+A_audio,Ololade/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday... but on Wednesday, my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly... I learned it's way better to communicate early when priorities shift.""",4,4,4,4,7,,True,1.29,,2026-12-18T08:28:06
+A_audio,Monika/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenarios... I acknowledged they knew the industry well, but explained diversification was about managing risk. We ended up compromising.""",4,4,4,4,7,,True,47.27,,2026-12-18T08:28:06
+A_audio,Ololade/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I asked them some questions about their tax situation and timeline first, then explained it as basically pay taxes now or pay taxes later. I used a simple example with actual numbers to show how each might work for them.",4,4,4,4,7,,True,1.25,,2026-12-18T08:28:07
+A_audio,Archer/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,3,4,5,,True,2.19,,2026-12-18T08:28:08
+A_audio,Markus/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I used a simple example with actual numbers just to show how each might work for them.",4,4,4,4,7,,True,1.34,,2026-12-18T08:28:09
+A_audio,Donovan/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly just to let them know the report would be a day late.""",4,4,4,4,7,,True,46.74,,2026-12-18T08:28:09
+A_audio,Burt/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,0.92,,2026-12-18T08:28:10
+A_audio,Ann/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... we ended up compromising. They kept a bigger position than I suggested, but not as concentrated as they wanted.""",4,4,4,4,7,,True,1.67,,2026-12-18T08:28:10
+A_audio,Charlotte/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.26,,2026-12-18T08:28:10
+A_audio,Toluwalope/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,92.45,,2026-12-18T08:28:10
+A_audio,Lucy/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... then we talked through some scenario... I acknowledged that they knew the industry well, but explained diversification was really about managing risk.""",4,4,4,4,7,,True,1.15,,2026-12-18T08:28:11
+A_audio,Makun/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,7,,True,1.64,,2026-12-18T08:28:12
+A_audio,Tara/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them. And actually, I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,7,,True,1.66,,2026-12-18T08:28:12
+A_audio,Toluwalope/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I committed to finishing a client report by Thursday, but on Wednesday my manager needed help with an urgent compliance request. I talked to my manager about prioritizing the compliance issue and reached out to the client directly. We rescheduled the meeting to Monday.",4,4,4,4,7,,True,1.47,,2026-12-18T08:28:12
+A_audio,Adeola/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.",4,4,4,4,7,,True,1.25,,2026-12-18T08:28:13
+A_audio,Toluwalope/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,1.55,,2026-12-18T08:28:14
+A_audio,Adam/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,1.43,,2026-12-18T08:28:15
+A_audio,Raj/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I walked through a comparison and suggested they talk to a tax professional too. They ended up opening a Roth and told me later they appreciated that I explained it clearly without pushing one option.",4,4,4,4,7,,True,16.41,,2026-12-18T08:28:27
+A_audio,Ann/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenario... we ended up compromising, they kept a bigger position than I suggested, but not as concentrated as they wanted.""",4,4,4,4,7,,True,16.84,,2026-12-18T08:28:29
+A_audio,Ejike/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I used a simple example with actual numbers to show how each might work for them.",4,4,4,4,7,,True,46.94,,2026-12-18T08:29:02
+A_audio,Donovan/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... Then we talked through some scenario... We ended up compromising.""",4,4,4,4,7,,True,1.26,,2026-12-18T08:29:03
+A_audio,Ziyu/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking, so I could understand it better. Then we talked through some scenarios... We ended up compromising.""",4,4,4,4,7,,True,1.29,,2026-12-18T08:29:04
+A_audio,Ejike/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.",4,4,4,4,7,,True,6.04,,2026-12-18T08:29:11
+A_audio,Lee/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday for a Friday meeting. But on Wednesday, my manager needed help with an urgent compliance request that had the same day deadline. I realized I couldn't do both well, so I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.32,,2026-12-18T08:29:12
+A_audio,Adam/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.28,,2026-12-18T08:29:13
+A_audio,Ejike/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, and then explained it as basically pay taxes now or pay taxes later. I used a simple example with actual numbers just to show how each might work for them.""",4,4,4,4,7,,True,1.23,,2026-12-18T08:29:14
+A_audio,Tara/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly just to let them know the report would be a day late.""",4,4,4,4,7,,True,47.54,,2026-12-18T08:29:15
+A_audio,Toluwalope/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better. Then we talked through some scenarios... I acknowledged that they knew the industry well, but explained diversification was really about managing risk.""",4,4,4,4,7,,True,1.32,,2026-12-18T08:29:16
+A_audio,Archer/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.23,,2026-12-18T08:29:16
+A_audio,Shrey/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, then explained it as basically pay taxes now or pay taxes later. I used a simple example with actual numbers to show how each might work for them.""",4,4,4,4,7,,True,1.1,,2026-12-18T08:29:17
+A_audio,Harry/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.23,,2026-12-18T08:29:18
+A_audio,Keith/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them.""",4,4,4,4,7,,True,51.62,,2026-12-18T08:29:20
+A_audio,Monika/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday for a Friday meeting, but on Wednesday my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly... we rescheduled the meeting to Monday.""",4,4,4,4,7,,True,5.82,,2026-12-18T08:29:22
+A_audio,Burt/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... then we talked through some scenario... I acknowledged that they knew the industry well, but explained diversification was really about managing risk.""",4,4,4,4,7,,True,1.29,,2026-12-18T08:29:22
+A_audio,George/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.29,,2026-12-18T08:29:23
+A_audio,Shelbi/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them.""",4,4,4,4,7,,True,1.25,,2026-12-18T08:29:23
+A_audio,Lisa/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,4.84,,2026-12-18T08:29:28
+A_audio,Ololade/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenarios... we ended up compromising.""",4,4,4,4,7,,True,4.82,,2026-12-18T08:29:32
+A_audio,Hope/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better. Then we talked through some scenario... I acknowledged that they knew the industry well, but explained diversification was really about managing risk.""",4,4,4,4,7,,True,1.4,,2026-12-18T08:29:34
+A_audio,Lisa/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,7,,True,16.38,,2026-12-18T08:29:35
+A_audio,Chinedu Dike/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday for a Friday meeting, but on Wednesday, my manager needed help with an urgent compliance request that had a same-day deadline.""",4,4,4,4,7,,True,29.56,,2026-12-18T08:30:03
+A_audio,Makun/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenarios... we ended up compromising.""",4,4,4,4,7,,True,5.51,,2026-12-18T08:30:09
+A_audio,Ann/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,48.04,,2026-12-18T08:30:11
+A_audio,Toluwalope/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,2.11,,2026-12-18T08:30:11
+A_audio,Makun/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I asked them to walk me through their thinking so I could understand it better. Then we talked through some scenario, like for example, what would happen if that stock dropped.",4,4,4,4,7,,True,1.39,,2026-12-18T08:30:12
+A_audio,Ololade/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I walked through a comparison and suggested they talk to a tax professional too. They ended up opening a Roth and told me later they appreciated that I explained it clearly without pushing one option.",4,4,4,4,7,,True,1.23,,2026-12-18T08:30:14
+A_audio,Julia/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I walked through a comparison and suggested they talk to a tax professional too. They ended up opening a Roth and told me later they appreciated that I explained it clearly without pushing one option.""",4,4,4,4,7,,True,3.9,,2026-12-18T08:30:15
+A_audio,Donovan/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,7,,True,1.07,,2026-12-18T08:30:15
+A_audio,Lee/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday for a Friday meeting, but on Wednesday, my manager needed help with an urgent compliance request that had a same-day deadline.""",4,4,4,4,7,,True,1.09,,2026-12-18T08:30:16
+A_audio,Monika/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better. Then we talked through some scenario, like for example, what would happen if that stock dropped.""",4,4,4,4,7,,True,1.15,,2026-12-18T08:30:16
+A_audio,Keith/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better. Then we talked through some scenarios... I acknowledged they knew the industry well, but explained diversification was about managing risk. We ended up compromising.""",4,4,4,4,7,,True,4.07,,2026-12-18T08:30:20
+A_audio,Ololade/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.15,,2026-12-18T08:30:21
+A_audio,Harry/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly just to let them know the report would be a day late.""",4,4,4,4,7,,True,5.23,,2026-12-18T08:30:21
+A_audio,Charlotte/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,47.16,,2026-12-18T08:30:22
+A_audio,Ololade/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.29,,2026-12-18T08:30:22
+A_audio,Mohit/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 3
+completeness: 4
+overall: 4
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,3,4,4,,True,0.96,,2026-12-18T08:30:23
+A_audio,Burt/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... then we talked through some scenarios... we ended up compromising.""",4,4,4,4,7,,True,1.44,,2026-12-18T08:30:23
+A_audio,Monika/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,4.66,,2026-12-18T08:30:26
+A_audio,Chinedu Dike/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.17,,2026-12-18T08:30:27
+A_audio,Shelbi/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report... but my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,4.52,,2026-12-18T08:30:28
+A_audio,Donovan/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.53,,2026-12-18T08:30:29
+A_audio,Anushri/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.16,,2026-12-18T08:30:31
+A_audio,Lucy/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,,,,,,,,False,151.35,RuntimeError('retries exhausted'),2026-12-18T08:30:45
+A_audio,George/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday... but on Wednesday my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,20.26,,2026-12-18T08:30:51
+A_audio,Mohit/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,6.23,,2026-12-18T08:30:57
+A_audio,Burt/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,17.08,,2026-12-18T08:31:14
+A_audio,Burt/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I had a client who wanted to open a retirement account, but didn't really understand the difference between a traditional IRA and a Roth IRA... I used a simple example with actual numbers... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,51.2,,2026-12-18T08:31:15
+A_audio,Lisa/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... Then we talked through some scenarios... I acknowledged they knew the industry well, but explained diversification was about managing risk.""",4,4,4,4,7,,True,47.75,,2026-12-18T08:31:15
+A_audio,Shrey/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... Then we talked through some scenario... I acknowledged that they knew the industry well, but explained diversification was really about managing risk.""",4,4,4,4,7,,True,1.15,,2026-12-18T08:31:15
+A_audio,Chinedu Dike/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... then we talked through some scenario... I acknowledged that they knew the industry well, but explained diversification was really about managing risk.""",4,4,4,4,7,,True,1.41,,2026-12-18T08:31:16
+A_audio,Lisa/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,1.28,,2026-12-18T08:31:16
+A_audio,Ejike/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenario... I acknowledged that they knew the industry well, but explained diversification was really about managing risk.""",4,4,4,4,7,,True,1.46,,2026-12-18T08:31:17
+A_audio,Archer/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I realized I couldn't do both well, so I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.61,,2026-12-18T08:31:18
+A_audio,Charlotte/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I used a simple example with actual numbers to show how each might work for them.",4,4,4,4,7,,True,1.21,,2026-12-18T08:31:19
+A_audio,Julia/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,7,,True,1.22,,2026-12-18T08:31:19
+A_audio,Adam/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday... my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly... we rescheduled the meeting to Monday.""",4,4,4,4,7,,True,1.2,,2026-12-18T08:31:20
+A_audio,Lee/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenario... I acknowledged that they knew the industry well, but explained diversification was really about managing risk.""",4,4,4,4,7,,True,1.1,,2026-12-18T08:31:20
+A_audio,Lisa/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday... but on Wednesday my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,4.87,,2026-12-18T08:31:20
+A_audio,Monika/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,1.12,,2026-12-18T08:31:21
+A_audio,Makun/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.1,,2026-12-18T08:31:21
+A_audio,Harry/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenario... I acknowledged that they knew the industry well but explained diversification was really about managing risk.""",4,4,4,4,7,,True,1.48,,2026-12-18T08:31:22
+A_audio,Raj/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I asked them to walk me through their thinking, then we talked through some scenarios, and we ended up compromising.",4,4,4,4,7,,True,1.03,,2026-12-18T08:31:22
+A_audio,Lee/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenarios... I acknowledged they knew the industry well, but explained diversification was about managing risk.""",4,4,4,4,7,,True,1.52,,2026-12-18T08:31:23
+A_audio,Hope/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,47.07,,2026-12-18T08:31:32
+A_audio,Markus/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.",4,4,4,4,7,,True,16.34,,2026-12-18T08:31:38
+A_audio,Lucy/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,7.13,,2026-12-18T08:31:46
+A_audio,Toluwalope/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I used a simple example with actual numbers to show how each might work for them.",4,4,4,4,7,,True,1.31,,2026-12-18T08:31:47
+A_audio,Monika/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday for a Friday meeting, but on Wednesday my manager needed help with an urgent compliance request that had a same-day deadline. I realized I couldn't do both well, so I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,17.07,,2026-12-18T08:32:04
+A_audio,Markus/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... then we talked through some scenarios... we ended up compromising.""",4,4,4,4,7,,True,1.43,,2026-12-18T08:32:05
+A_audio,Keith/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday... my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly... we rescheduled the meeting to Monday.""",4,4,4,4,7,,True,47.46,,2026-12-18T08:32:08
+A_audio,Anushri/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,47.69,,2026-12-18T08:32:11
+A_audio,Hope/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 3
+completeness: 4
+overall: 4
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,3,4,4,,True,6.03,,2026-12-18T08:32:11
+A_audio,Keith/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.35,,2026-12-18T08:32:13
+A_audio,Chinedu Dike/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,5.17,,2026-12-18T08:32:14
+A_audio,Charlotte/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better. Then we talked through some scenario, like, for example, what would happen if that stock dropped.""",4,4,4,4,7,,True,1.15,,2026-12-18T08:32:14
+A_audio,Toluwalope/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking, so I could understand it better. Then we talked through some scenarios... I explained diversification was about managing risk.""",4,4,4,4,7,,True,1.32,,2026-12-18T08:32:15
+A_audio,Ejike/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I asked them to walk me through their thinking so I could understand it better. Then we talked through some scenarios like what would happen if that stock dropped. We ended up compromising.",4,4,4,4,7,,True,1.63,,2026-12-18T08:32:16
+A_audio,Donovan/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 3
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,3,4,4,6,,True,5.27,,2026-12-18T08:32:16
+A_audio,Shelbi/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them. I made sure to mention I wasn't giving tax advice, just explaining the options.""",4,4,4,4,7,,True,1.59,,2026-12-18T08:32:17
+A_audio,Shelbi/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday... my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly... we rescheduled the meeting to Monday.""",4,4,4,4,7,,True,1.24,,2026-12-18T08:32:17
+A_audio,Harry/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... then we talked through some scenarios... we ended up compromising.""",4,4,4,4,7,,True,1.07,,2026-12-18T08:32:18
+A_audio,Ejike/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: I was at a financial services firm helping onboard clients and answer their questions about accounts.",4,2,4,4,5,,True,1.9,,2026-12-18T08:32:18
+A_audio,Mohit/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,1.21,,2026-12-18T08:32:19
+A_audio,Ann/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer the questions about accounts.""",4,2,4,4,5,,True,47.76,,2026-12-18T08:32:19
+A_audio,Shelbi/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,4.63,,2026-12-18T08:32:21
+A_audio,Keith/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them.""",4,4,4,4,7,,True,4.19,,2026-12-18T08:32:25
+A_audio,Shrey/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,3,4,5,,True,47.34,,2026-12-18T08:33:05
+A_audio,Lee/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,1.36,,2026-12-18T08:33:07
+A_audio,Anushri/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... I acknowledged they knew the industry well, but explained diversification was about managing risk. We ended up compromising.""",4,4,4,4,7,,True,47.43,,2026-12-18T08:33:07
+A_audio,Adam/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,1.18,,2026-12-18T08:33:08
+A_audio,Raj/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I committed to finishing a client report by Thursday for a Friday meeting, but on Wednesday my manager needed help with an urgent compliance request. I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly to let them know the report would be a day late.",4,4,4,4,7,,True,2.62,,2026-12-18T08:33:09
+A_audio,Adeola/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: I used a simple example with actual numbers just to show how each might work for them. I also made sure to mention I wasn't giving tax advice, just explaining the options.",4,4,4,4,7,,True,1.58,,2026-12-18T08:33:10
+A_audio,Mohit/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... we talked through some scenarios... we ended up compromising.""",4,4,4,4,7,,True,1.18,,2026-12-18T08:33:11
+A_audio,Raj/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue and then I reached out to the client directly just to let them know the report would be a day late.""",4,4,4,4,7,,True,1.7,,2026-12-18T08:33:11
+A_audio,Julia/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... I acknowledged that they knew the industry well, but explained diversification was really about managing risk. We ended up compromising.""",4,4,4,4,7,,True,1.14,,2026-12-18T08:33:12
+A_audio,Adeola/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 3
+completeness: 4
+overall: 4
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,3,4,4,,True,47.02,,2026-12-18T08:33:12
+A_audio,Shrey/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday for a Friday meeting, but on Wednesday, my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.29,,2026-12-18T08:33:13
+A_audio,Ann/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,1.88,,2026-12-18T08:33:13
+A_audio,Anushri/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,2.02,,2026-12-18T08:33:14
+A_audio,Donovan/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3.1-flash-lite,api:v1beta,content-v1,a2403cd2d86d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I used a simple example with actual numbers just to show how each might work for them... I walked through a comparison and suggested they talk to a tax professional too.""",4,4,4,4,7,,True,1.8,,2026-12-18T08:33:15
+A_audio,Lucy/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I committed to finishing a client report by Thursday... but on Wednesday my manager needed help with an urgent compliance request... I talked to my manager about prioritizing the compliance issue... and then I reached out to the client directly to let them know the report would be a day late.""",4,4,4,4,7,,True,1.45,,2026-12-18T08:33:16
+A_audio,Mohit/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3.1-flash-lite,api:v1beta,content-v1,3a70abf5275c,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 4
+completeness: 4
+overall: 5
+evidence_quote: ""I was at a financial services firm, helping onboard clients and answer their questions about accounts.""",4,2,4,4,5,,True,1.21,,2026-12-18T08:33:16
+A_audio,Hope/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3.1-flash-lite,api:v1beta,content-v1,c9177cc090ec,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly just to let them know the report would be a day late.""",4,4,4,4,7,,True,1.63,,2026-12-18T08:33:18
+A_audio,Chinedu Dike/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3.1-flash-lite,api:v1beta,content-v1,3560ec59268e,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking... then we talked through some scenarios... we ended up compromising.""",4,4,4,4,7,,True,72.66,,2026-12-18T08:33:32

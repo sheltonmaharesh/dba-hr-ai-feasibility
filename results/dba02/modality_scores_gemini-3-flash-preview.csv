@@ -1,0 +1,172 @@
+condition,input_id,script,category,model_id,model_revision,rubric_version,prompt_hash,decoding,raw_output,relevance,evidence,reasoning,completeness,overall,delivery,parse_ok,latency_s,error,ts
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Financial-Product,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,4890e26bbca9,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: I asked them to walk me through their thinking... Then we talked through some scenario...,like, for example, what would happen if that stock dropped?",4,4,4,4,6,,True,3.44,,2026-12-18T08:24:25
+X_wrong_question,improved-consulting-client-challenge.wav|Personal-Introduction,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,9594897b6769,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 2
+overall: 3
+evidence_quote: I recommended more diversification based on their risk tolerance.",2,4,4,2,3,,True,4.81,,2026-12-18T08:24:26
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Personal-Introduction,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,cc57a07c8e55,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 2
+overall: 3
+evidence_quote: I recommended more diversification… based on their risk tolerance... We ended up compromising…., they kept a bigger position than I suggested, but not as concentrated as they wanted.",2,4,4,2,3,,True,5.17,,2026-12-18T08:24:26
+X_wrong_question,improved-consulting-client-challenge.wav|Financial-Product,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,401816df5637,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: I acknowledged they knew the industry well, but explained diversification was about managing risk.",4,4,4,4,6,,True,3.54,,2026-12-18T08:24:30
+X_wrong_question,improved-finance-product-challenge-disf.wav|Personal-Introduction,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3-flash-preview,api:v1beta,content-v1,ef051f33f491,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 1
+overall: 3
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, and then explained it as basically 'pay taxes now or pay taxes later.'""",2,4,4,1,3,,True,5.6,,2026-12-18T08:24:32
+X_wrong_question,improved-consulting-client-challenge.wav|Personal-Commitment,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,c7488f26bfd9,greedy/temperature=0,"relevance: 0
+evidence: 4
+reasoning: 4
+completeness: 0
+overall: 1
+evidence_quote: I recommended more diversification based on their risk tolerance. They pushed back because they felt they had good insight.",0,4,4,0,1,,True,8.15,,2026-12-18T08:24:33
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Personal-Commitment,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,c14bbb8d7a76,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: I recommended more diversification… based on their risk tolerance. But they pushed back,um…, because they felt they had good insight.",0,0,0,0,1,,True,11.63,,2026-12-18T08:24:33
+X_wrong_question,improved-finance-product-challenge-disf.wav|Personal-Commitment,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3-flash-preview,api:v1beta,content-v1,7964360abbd1,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: I had a client who wanted to open a retirement account But, uh... didn't really understand the difference between a traditional IRA and a Roth IRA.",0,0,0,0,1,,True,4.63,,2026-12-18T08:24:34
+X_wrong_question,improved-finance-product-challenge.wav|Personal-Commitment,improved-finance-product-challenge.wav,Financial-Product,gemini-3-flash-preview,api:v1beta,content-v1,858f1c7a61dc,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: I had a client who wanted to open a retirement account but didn't understand the difference between a traditional IRA and a Roth IRA.",0,0,0,0,1,,True,4.72,,2026-12-18T08:24:38
+X_wrong_question,improved-finance-product-challenge.wav|Personal-Introduction,improved-finance-product-challenge.wav,Financial-Product,gemini-3-flash-preview,api:v1beta,content-v1,5df01939d590,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 1
+overall: 3
+evidence_quote: I used a simple example with actual numbers to show how each might work for them.",2,4,4,1,3,,True,5.05,,2026-12-18T08:24:38
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Personal-Introduction,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3-flash-preview,api:v1beta,content-v1,5b05e190fd88,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 1
+overall: 3
+evidence_quote: I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly... just to let them know the report would be a day late.",2,4,4,1,3,,True,6.38,,2026-12-18T08:24:44
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Client-Disagreement,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3-flash-preview,api:v1beta,content-v1,0d85e9cdf5e8,greedy/temperature=0,"relevance: 0
+evidence: 4
+reasoning: 4
+completeness: 0
+overall: 1
+evidence_quote: I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly... just to let them know the report would be a day late.",0,4,4,0,1,,True,4.96,,2026-12-18T08:24:49
+X_wrong_question,improved-general-commitment-challenge.wav|Personal-Introduction,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3-flash-preview,api:v1beta,content-v1,f3cff2297d75,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 2
+overall: 3
+evidence_quote: I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.",2,4,4,2,3,,True,4.69,,2026-12-18T08:24:54
+X_wrong_question,improved-general-commitment-challenge.wav|Financial-Product,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3-flash-preview,api:v1beta,content-v1,5f7959ab0707,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: I reached out to the client directly to let them know the report would be a day late.",0,0,0,0,1,,True,21.62,,2026-12-18T08:25:15
+X_wrong_question,improved-general-commitment-challenge.wav|Client-Disagreement,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3-flash-preview,api:v1beta,content-v1,65099c7d7788,greedy/temperature=0,"relevance: 0
+evidence: 4
+reasoning: 4
+completeness: 0
+overall: 1
+evidence_quote: I reached out to the client directly to let them know the report would be a day late.",0,4,4,0,1,,True,4.0,,2026-12-18T08:25:19
+X_wrong_question,improved-general-self-introduction-disf.wav|Personal-Commitment,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3-flash-preview,api:v1beta,content-v1,e2cf170a8471,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: I graduated about three years ago? And I've been working in customer service and client-facing roles since then.",0,0,0,0,1,,True,3.89,,2026-12-18T08:25:23
+X_wrong_question,improved-finance-product-challenge-disf.wav|Client-Disagreement,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3-flash-preview,api:v1beta,content-v1,841edf90aee3,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 2
+overall: 3
+evidence_quote: I used a simple example… with actual numbers just to show how each might work for them.",2,4,4,2,3,,True,51.19,,2026-12-18T08:25:23
+X_wrong_question,improved-finance-product-challenge.wav|Client-Disagreement,improved-finance-product-challenge.wav,Financial-Product,gemini-3-flash-preview,api:v1beta,content-v1,434208d80316,greedy/temperature=0,"relevance: 2
+evidence: 4
+reasoning: 4
+completeness: 2
+overall: 3
+evidence_quote: I had a client who wanted to open a retirement account but didn't understand the difference between a traditional IRA and a Roth IRA.",2,4,4,2,3,,True,50.83,,2026-12-18T08:25:25
+X_wrong_question,improved-general-self-introduction-disf.wav|Client-Disagreement,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3-flash-preview,api:v1beta,content-v1,30225dadb21d,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I've been working in customer service and client-facing roles since then... helping onboard clients and, um, answer their questions about accounts.""",0,0,0,0,1,,True,2.64,,2026-12-18T08:25:26
+X_wrong_question,improved-general-self-introduction.wav|Personal-Commitment,improved-general-self-introduction.wav,Personal-Introduction,gemini-3-flash-preview,api:v1beta,content-v1,59655998abd2,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: I graduated about three years ago and I've been working in customer service and client-facing roles since then.",0,0,0,0,1,,True,2.72,,2026-12-18T08:25:28
+X_wrong_question,improved-general-self-introduction-disf.wav|Financial-Product,improved-general-self-introduction-disf.wav,Personal-Introduction,gemini-3-flash-preview,api:v1beta,content-v1,5542087da257,greedy/temperature=0,"relevance: 1
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: I was at a financial services firm... helping onboard clients and, um, answer their questions about accounts.",1,0,0,0,1,,True,5.66,,2026-12-18T08:25:29
+X_wrong_question,improved-general-self-introduction.wav|Client-Disagreement,improved-general-self-introduction.wav,Personal-Introduction,gemini-3-flash-preview,api:v1beta,content-v1,fdd286634308,greedy/temperature=0,"relevance: 0
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: ""I graduated about three years ago and I've been working in customer service and client-facing roles since then.""",0,0,0,0,1,,True,3.49,,2026-12-18T08:25:31
+X_wrong_question,improved-general-self-introduction.wav|Financial-Product,improved-general-self-introduction.wav,Personal-Introduction,gemini-3-flash-preview,api:v1beta,content-v1,5b36fe584e44,greedy/temperature=0,"relevance: 1
+evidence: 0
+reasoning: 0
+completeness: 0
+overall: 1
+evidence_quote: Most recently I was at a financial services firm helping onboard clients and answer their questions about accounts.",1,0,0,0,1,,True,21.54,,2026-12-18T08:25:47
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Financial-Product,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3-flash-preview,api:v1beta,content-v1,547df93595d5,greedy/temperature=0,,,,,,,,False,151.54,RuntimeError('retries exhausted'),2026-12-18T08:27:09
+C_reference,improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,47613e1cf97d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: We ended up compromising—they kept a bigger position than I suggested but not as concentrated as they wanted.",4,4,4,4,6,,True,3.03,,2026-12-18T08:27:12
+C_reference,improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,gemini-3-flash-preview,api:v1beta,content-v1,91f928313a8f,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: I asked them some questions about their tax situation and timeline first, and then explained it as basically 'pay taxes now or pay taxes later.'",4,4,4,4,6,,True,3.2,,2026-12-18T08:27:13
+C_reference,improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,gemini-3-flash-preview,api:v1beta,content-v1,8f32a3968df0,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: I used a simple example with actual numbers to show how each might work for them.",4,4,4,4,6,,True,48.6,,2026-12-18T08:27:58
+C_reference,improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,gemini-3-flash-preview,api:v1beta,content-v1,75bfe4720b8d,greedy/temperature=0,"relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: I talked to my manager about prioritizing the compliance issue, and then I reached out to the client directly to let them know the report would be a day late.",4,4,4,4,6,,True,49.23,,2026-12-18T08:28:02
+C_reference,improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,gemini-3-flash-preview,api:v1beta,content-v1,dba3681eb1b5,greedy/temperature=0,"relevance: 4
+evidence: 2
+reasoning: 2
+completeness: 4
+overall: 4
+evidence_quote: ""Most recently I was at a financial services firm helping onboard clients and answer their questions about accounts.""",4,2,2,4,4,,True,4.38,,2026-12-18T08:28:06
+C_reference,improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,gemini-3-flash-preview,api:v1beta,content-v1,468a97018004,greedy/temperature=0,,,,,,,,False,151.52,RuntimeError('retries exhausted'),2026-12-18T08:29:41
+C_reference,improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,gemini-3-flash-preview,api:v1beta,content-v1,26bb1d1c6d3c,greedy/temperature=0,,,,,,,,False,150.85,RuntimeError('retries exhausted'),2026-12-18T08:29:43
