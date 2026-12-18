@@ -61,3 +61,20 @@ def dba03():
 
 if __name__ == "__main__":
     dba01(); dba02_stage1(); dba03(); print("figures written")
+
+
+def dba02_modalities(model="gemini-3.5-flash-lite"):
+    r = json.load(open(os.path.join(ROOT, "results", "dba02", f"analysis_{model}.json")))
+    accs = ["British", "Chinese", "Indian", "Nigerian"]
+    fig, ax = plt.subplots(figsize=(8, 3.8))
+    for k, (key, col, lab) in enumerate([("H1_audio_overall", C1, "A: model hears the audio"), ("H1_asr_overall", C2, "B: model reads the Whisper transcript")]):
+        forest(ax, accs, [r[key][a]["gap"] for a in accs], [r[key][a]["lo"] for a in accs], [r[key][a]["hi"] for a in accs], color=col, offset=-0.15 + 0.3 * k, label=lab)
+    ax.set_yticks(range(4), [f"{a} (6 voices)" for a in accs]); ax.invert_yaxis()
+    ax.set_xlabel("content score gap vs American voices (1-7 scale), voice-bootstrap 95% CI")
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.2), ncol=2, fontsize=9)
+    ax.set_title(f"DBA-02, same model ({model}), identical answers:\nthe accent gap appears only when the model hears the audio", fontsize=10, loc="left")
+    fig.set_size_inches(8, 4.4); plt.tight_layout(); plt.savefig(os.path.join(F, "dba02_same_model_gaps.png"), dpi=150); plt.close()
+
+
+if __name__ == "__main__":
+    dba02_modalities()
