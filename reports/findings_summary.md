@@ -49,9 +49,9 @@ Other results:
 
 **Specific problem.** The specific problem is that employers using artificial intelligence-assisted recruitment for asynchronous English-language job interviews face a risk of accent-related disparities in audio-based candidate assessments, potentially undermining the fairness and consistency of candidate screening (Hickman et al., 2022; Srivastava et al., 2026).
 
-**Purpose.** The purpose of this quantitative experimental study is to determine whether differences in candidate assessment scores between audio-based and transcript-based assessments vary across accent groups and artificial intelligence models using publicly available secondary speech data representative of asynchronous English-language job interviews for employers using artificial intelligence-assisted recruitment.
+**Purpose.** The purpose of this quantitative experimental study is to determine whether differences in candidate assessment scores between audio-based and transcript-based assessments vary across accent groups by applying multiple artificial intelligence models to publicly available secondary speech data representative of asynchronous English-language job interviews for employers using artificial intelligence-assisted recruitment.
 
-**Significance.** The significance of the study lies in providing empirical evidence on accent-related assessment disparities across input modalities and artificial intelligence models in asynchronous English-language job interviews (Bokkahalli Satish et al., 2026; Srivastava et al., 2026). The findings could inform employers and human resource leaders in selecting appropriate assessment modalities to support fair and consistent candidate screening (Hickman et al., 2022; Hunkenschroer & Lütge, 2022). The study could also guide artificial intelligence governance professionals in establishing auditing and monitoring practices to identify potential accent-related disparities in recruitment assessments (Raghavan et al., 2020; Tippins et al., 2021).
+**Significance.** The Significance of the Study lies in providing empirical evidence on accent-related assessment disparities between input modalities evaluated using multiple artificial intelligence models in asynchronous English-language job interviews (Bokkahalli Satish et al., 2026; Srivastava et al., 2026). The findings could inform employers and human resource leaders in selecting appropriate assessment modalities to support fair and consistent candidate screening (Hickman et al., 2022; Hunkenschroer & Lütge, 2022). The study could also guide artificial intelligence governance professionals in establishing auditing and monitoring practices to identify potential accent-related disparities in recruitment assessments (Raghavan et al., 2020; Tippins et al., 2021).
 
 ### References
 - Bokkahalli Satish, S. H., Minixhofer, C., Teleki, M., Caverlee, J., Klejch, O., Bell, P., Henter, G. E., & Székely, É. (2026). The voice behind the words: Quantifying intersectional bias in SpeechLLMs. In *Proceedings of Interspeech 2026* (pp. 953–957). https://doi.org/10.21437/Interspeech.2026-1918
@@ -66,7 +66,7 @@ Other results:
 - **GPS:** says who is affected (employers using artificial intelligence-assisted recruitment), what is wrong (accent-related disparities in audio-based assessments) and the consequence (less reliable screening). It has 2 citations.
 - **SPS:** repeats the GPS word for word and narrows only the context, to English-language job interviews. It has 2 citations.
 - **Purpose:** names the method and design (quantitative experimental) and uses the verb "determine".
-  - Independent variables: assessment modality (audio vs transcript), accent group and AI model.
+  - Independent variables: assessment modality (audio vs transcript) and accent group; multiple AI models are applied as part of the procedure.
   - Dependent variable: candidate assessment scores.
   - The transcript-based assessment is the comparison condition.
 - **Significance:** 3 sentences, each with 2 citations. It covers 3 beneficiary groups: research, employers and human resource leaders, and AI governance professionals.

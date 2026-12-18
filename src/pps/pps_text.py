@@ -6,12 +6,12 @@ SPS = ("The specific problem is that employers using artificial intelligence-ass
        "job interviews face a risk of accent-related disparities in audio-based candidate assessments, potentially undermining the "
        "fairness and consistency of candidate screening (Hickman et al., 2022; Srivastava et al., 2026).")
 PURPOSE = ("The purpose of this quantitative experimental study is to determine whether differences in candidate assessment scores "
-           "between audio-based and transcript-based assessments vary across accent groups and artificial intelligence models using "
-           "publicly available secondary speech data representative of asynchronous English-language job interviews for employers "
+           "between audio-based and transcript-based assessments vary across accent groups by applying multiple artificial "
+           "intelligence models to publicly available secondary speech data representative of asynchronous English-language job interviews for employers "
            "using artificial intelligence-assisted recruitment.")
 SIG = [
- ("The significance of the study lies in providing empirical evidence on accent-related assessment disparities across input "
-  "modalities and artificial intelligence models in asynchronous English-language job interviews "
+ ("The Significance of the Study lies in providing empirical evidence on accent-related assessment disparities between input "
+  "modalities evaluated using multiple artificial intelligence models in asynchronous English-language job interviews "
   "(Bokkahalli Satish et al., 2026; Srivastava et al., 2026)."),
  ("The findings could inform employers and human resource leaders in selecting appropriate assessment modalities to support fair "
   "and consistent candidate screening (Hickman et al., 2022; Hunkenschroer & Lütge, 2022)."),

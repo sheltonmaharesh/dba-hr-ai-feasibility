@@ -29,6 +29,12 @@ for row in t.rows:
         c.width=Inches(w)
         for pp in c.paragraphs:
             for rr in pp.runs: rr.font.size=Pt(10)
+d.add_heading('Novelty relative to Srivastava et al. (2026)',2)
+for para in [
+ 'Srivastava et al. (2026) presented the same spoken answers in five English accents to seven audio language models and asked the models to rate the speakers. Their study is the closest prior work and supplies the public speech data this study re-uses.',
+ 'Their only use of transcripts was a quality check: they transcribed the audio (with GPT Audio) to show that transcription accuracy was similar across accents, concluding that the rating penalties were not caused by transcription errors (Section 2 and Appendix G of the paper). They did not ask the same model to assess the transcript, or the original script, as a separate input condition, and they report no audio-versus-transcript comparison of assessment scores.',
+ 'This study adds that comparison. The same model assesses the same answer three ways: as audio, as an automatic transcript, and as the reference script (the baseline). Any accent gap present in audio but absent in transcripts therefore isolates how a response sounds from what it says. Content scoring uses a candidate-assessment rubric with a wrong-question validity check, tested across multiple models. A literature search on 18 December 2026 (OpenAlex) found no peer-reviewed study of this design in recruitment; the nearest related work used human raters (Liu, 2026, master\'s thesis, Saint Mary\'s University).',
+]: d.add_paragraph(para)
 d.add_paragraph()
 d.add_paragraph('All six references are peer-reviewed and were verified on 18 December 2026 against the OpenAlex scholarly database (authors, title, venue, volume, pages and DOI); the two 2026 papers were also retrieved and read in full.').runs[0].italic=True
 d.save('PPS_Draft1_with_verified_references.docx')
