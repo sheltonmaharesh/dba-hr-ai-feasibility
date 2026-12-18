@@ -1,0 +1,10 @@
+{
+ "pairs": 1600,
+ "own_job_pairs": 340,
+ "flagged_own_job": 128,
+ "flagged_cheaters": 108,
+ "cheaters": 128,
+ "flagged_honest_own_job": 20,
+ "honest_own_job": 212,
+ "flagged_padded": 20
+}

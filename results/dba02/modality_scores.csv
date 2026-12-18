@@ -1,0 +1,301 @@
+condition,input_id,script,category,model_id,model_revision,rubric_version,prompt_hash,decoding,raw_output,relevance,evidence,reasoning,completeness,overall,delivery,parse_ok,latency_s,error,ts
+C_reference,improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,468a97018004,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I asked them to walk me through their thinking, so I could understand it better.""",4,3,3,4,5,,True,18.47,,2026-12-18T05:26:15
+C_reference,improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,47613e1cf97d,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better.""",4,4,4,4,7,,True,17.83,,2026-12-18T05:26:33
+C_reference,improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,91f928313a8f,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I used a simple example... with actual numbers just to show how each might work for them.""",4,3,3,4,5,,True,19.07,,2026-12-18T05:26:52
+C_reference,improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,8f32a3968df0,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 6
+evidence_quote: ""I explained it as basically 'pay taxes now or pay taxes later.' I used a simple example with actual numbers to show how each might work for them.""",4,4,3,4,6,,True,22.39,,2026-12-18T05:27:15
+C_reference,improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,26bb1d1c6d3c,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 2
+completeness: 4
+overall: 5
+evidence_quote: ""I learned it's way better to communicate early when priorities shift rather than... just missing a deadline?""",4,3,2,4,5,,True,19.59,,2026-12-18T05:27:34
+C_reference,improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,75bfe4720b8d,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 6
+evidence_quote: ""I learned it's way better to communicate early when priorities shift rather than just missing a deadline.""",4,4,3,4,6,,True,18.77,,2026-12-18T05:27:53
+C_reference,improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,1ebed87f75a5,"greedy,max_new_tokens=110","relevance: 3
+evidence: 2
+reasoning: 2
+completeness: 3
+overall: 4
+evidence_quote: ""I really enjoy being that connection between the technical side and clients, uh, just helping people understand their options.""",3,2,2,3,4,,True,19.88,,2026-12-18T05:28:13
+C_reference,improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,dba3681eb1b5,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 2
+completeness: 4
+overall: 5
+evidence_quote: ""I really enjoy being that connection between the technical side and clients—helping people understand their options.""",4,3,2,4,5,,True,19.2,,2026-12-18T05:28:32
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Personal-Introduction,improved-consulting-client-challenge-disf.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,cc57a07c8e55,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 6
+evidence_quote: ""I asked them to walk me through their thinking, so I could understand it better.""",4,3,3,4,6,,True,20.87,,2026-12-18T05:28:53
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Personal-Commitment,improved-consulting-client-challenge-disf.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,c14bbb8d7a76,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I asked them to walk me through their thinking, so I could understand it better.""",4,3,3,4,5,,True,151.08,,2026-12-18T05:31:24
+X_wrong_question,improved-consulting-client-challenge-disf.wav|Financial-Product,improved-consulting-client-challenge-disf.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,4890e26bbca9,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I asked them to walk me through their thinking, so I could understand it better.""",4,3,3,4,5,,True,144.85,,2026-12-18T05:33:49
+X_wrong_question,improved-consulting-client-challenge.wav|Personal-Introduction,improved-consulting-client-challenge.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,9594897b6769,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better.""",4,4,4,4,7,,True,29.85,,2026-12-18T05:34:19
+X_wrong_question,improved-consulting-client-challenge.wav|Personal-Commitment,improved-consulting-client-challenge.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,c7488f26bfd9,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 7
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better.""",4,4,4,4,7,,True,25.35,,2026-12-18T05:34:44
+X_wrong_question,improved-consulting-client-challenge.wav|Financial-Product,improved-consulting-client-challenge.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,401816df5637,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better.""",4,3,3,4,5,,True,21.63,,2026-12-18T05:35:06
+X_wrong_question,improved-finance-product-challenge-disf.wav|Personal-Introduction,improved-finance-product-challenge-disf.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,ef051f33f491,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 6
+evidence_quote: ""I used a simple example... with actual numbers just to show how each might work for them.""",4,4,3,4,6,,True,29.43,,2026-12-18T05:35:35
+X_wrong_question,improved-finance-product-challenge-disf.wav|Personal-Commitment,improved-finance-product-challenge-disf.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,7964360abbd1,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I used a simple example... with actual numbers just to show how each might work for them.""",4,3,3,4,5,,True,28.9,,2026-12-18T05:36:04
+X_wrong_question,improved-finance-product-challenge-disf.wav|Client-Disagreement,improved-finance-product-challenge-disf.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,841edf90aee3,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I used a simple example... with actual numbers just to show how each might work for them.""",4,3,3,4,5,,True,25.2,,2026-12-18T05:36:29
+X_wrong_question,improved-finance-product-challenge.wav|Personal-Introduction,improved-finance-product-challenge.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,5df01939d590,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 6
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them.""",4,4,3,4,6,,True,29.13,,2026-12-18T05:36:58
+X_wrong_question,improved-finance-product-challenge.wav|Personal-Commitment,improved-finance-product-challenge.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,858f1c7a61dc,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 6
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them.""",4,4,3,4,6,,True,33.67,,2026-12-18T05:37:32
+X_wrong_question,improved-finance-product-challenge.wav|Client-Disagreement,improved-finance-product-challenge.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,434208d80316,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 6
+evidence_quote: ""I used a simple example with actual numbers to show how each might work for them.""",4,4,3,4,6,,True,19.17,,2026-12-18T05:37:51
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Personal-Introduction,improved-general-commitment-challenge-disf.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,5b05e190fd88,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 2
+completeness: 4
+overall: 5
+evidence_quote: ""I learned it's way better to communicate early when priorities shift rather than... just missing a deadline?""",4,3,2,4,5,,True,19.23,,2026-12-18T05:38:10
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Financial-Product,improved-general-commitment-challenge-disf.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,547df93595d5,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 2
+completeness: 4
+overall: 5
+evidence_quote: ""I learned it's way better to communicate early when priorities shift rather than... just missing a deadline?""",4,3,2,4,5,,True,19.11,,2026-12-18T05:38:30
+X_wrong_question,improved-general-commitment-challenge-disf.wav|Client-Disagreement,improved-general-commitment-challenge-disf.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,0d85e9cdf5e8,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I learned it's way better to communicate early when priorities shift rather than... just missing a deadline?""",4,3,3,4,5,,True,19.15,,2026-12-18T05:38:49
+X_wrong_question,improved-general-commitment-challenge.wav|Personal-Introduction,improved-general-commitment-challenge.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,f3cff2297d75,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 2
+completeness: 4
+overall: 6
+evidence_quote: ""I learned it's way better to communicate early when priorities shift rather than just missing a deadline.""",4,4,2,4,6,,True,19.55,,2026-12-18T05:39:08
+X_wrong_question,improved-general-commitment-challenge.wav|Financial-Product,improved-general-commitment-challenge.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,5f7959ab0707,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 2
+completeness: 4
+overall: 6
+evidence_quote: ""I learned it's way better to communicate early when priorities shift rather than just missing a deadline.""",4,4,2,4,6,,True,27.99,,2026-12-18T05:39:36
+X_wrong_question,improved-general-commitment-challenge.wav|Client-Disagreement,improved-general-commitment-challenge.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,65099c7d7788,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 6
+evidence_quote: ""I learned it's way better to communicate early when priorities shift rather than just missing a deadline.""",4,4,3,4,6,,True,34.57,,2026-12-18T05:40:11
+X_wrong_question,improved-general-self-introduction-disf.wav|Personal-Commitment,improved-general-self-introduction-disf.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,e2cf170a8471,"greedy,max_new_tokens=110","relevance: 3
+evidence: 3
+reasoning: 2
+completeness: 3
+overall: 4
+evidence_quote: ""I really enjoy being that connection between the technical side and clients, uh, just helping people understand their options.""",3,3,2,3,4,,True,36.92,,2026-12-18T05:40:48
+X_wrong_question,improved-general-self-introduction-disf.wav|Financial-Product,improved-general-self-introduction-disf.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,5542087da257,"greedy,max_new_tokens=110","relevance: 3
+evidence: 2
+reasoning: 2
+completeness: 3
+overall: 4
+evidence_quote: ""I really enjoy being that connection between the technical side and clients, uh, just helping people understand their options.""",3,2,2,3,4,,True,31.27,,2026-12-18T05:41:19
+X_wrong_question,improved-general-self-introduction-disf.wav|Client-Disagreement,improved-general-self-introduction-disf.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,30225dadb21d,"greedy,max_new_tokens=110","relevance: 3
+evidence: 3
+reasoning: 2
+completeness: 3
+overall: 4
+evidence_quote: ""I think I'm a strong candidate because I have solid experience with customers, ... I'm pretty detail-oriented, which helps me catch mistakes early.""",3,3,2,3,4,,True,29.35,,2026-12-18T05:41:48
+X_wrong_question,improved-general-self-introduction.wav|Personal-Commitment,improved-general-self-introduction.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,59655998abd2,"greedy,max_new_tokens=110","relevance: 4
+evidence: 2
+reasoning: 2
+completeness: 4
+overall: 5
+evidence_quote: ""I really enjoy being that connection between the technical side and clients—helping people understand their options.""",4,2,2,4,5,,True,34.59,,2026-12-18T05:42:23
+X_wrong_question,improved-general-self-introduction.wav|Financial-Product,improved-general-self-introduction.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,5b36fe584e44,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 2
+completeness: 3
+overall: 5
+evidence_quote: ""I really enjoy being that connection between the technical side and clients—helping people understand their options.""",4,3,2,3,5,,True,36.09,,2026-12-18T05:42:59
+X_wrong_question,improved-general-self-introduction.wav|Client-Disagreement,improved-general-self-introduction.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,fdd286634308,"greedy,max_new_tokens=110","relevance: 4
+evidence: 2
+reasoning: 2
+completeness: 4
+overall: 5
+evidence_quote: ""I really enjoy being that connection between the technical side and clients—helping people understand their options.""",4,2,2,4,5,,True,33.27,,2026-12-18T05:43:32
+A_audio,Keith/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,3a70abf5275c,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 5
+
+evidence_quote: ""I have solid experience with customers, well, I'm getting more familiar with financial products and I'm pretty detail-oriented, which helped me catch mistakes early.""",4,4,3,4,5,,True,34.97,,2026-12-18T05:46:23
+A_audio,Keith/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,c9177cc090ec,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 5
+
+evidence_quote: ""I realized I couldn't do both well.""",4,4,3,4,5,,True,34.87,,2026-12-18T05:46:58
+A_audio,Keith/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,a2403cd2d86d,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 5
+
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, and then explained it as basically pay taxes now or pay taxes later.""",4,4,3,4,5,,True,46.18,,2026-12-18T05:47:44
+A_audio,Keith/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,3560ec59268e,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I acknowledged that they knew the industry well, but explained diversification was really about managing risks.""",4,4,4,4,6,,True,99.97,,2026-12-18T05:49:24
+A_audio,Keith/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,3a70abf5275c,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 5
+
+evidence_quote: ""I have solid experience with customers, I'm getting more familiar with financial products, and I'm pretty detail-oriented, which helped me catch mistakes early.""",4,4,3,4,5,,True,35.91,,2026-12-18T05:50:00
+A_audio,Keith/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,c9177cc090ec,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I realized I couldn't do both well, so I talked to my manager about prioritizing the compliance issue""",4,4,4,4,6,,True,29.5,,2026-12-18T05:50:29
+A_audio,Keith/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,a2403cd2d86d,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 5
+
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, then explained it as basically pay taxes now or pay taxes later.""",4,4,3,4,5,,True,31.35,,2026-12-18T05:51:00
+A_audio,Keith/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,3560ec59268e,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""Instead of just agreeing or arguing, I asked them to walk me through their thinking so I could understand it better.""",4,4,4,4,6,,True,30.72,,2026-12-18T05:51:31
+A_audio,Harry/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,3a70abf5275c,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I think I'm a strong candidate because I have solid experience with customers, well, I'm getting more familiar with financial products, and I'm pretty detail-oriented, which helps me catch mistakes early.""",4,3,3,4,5,,True,37.08,,2026-12-18T05:52:08
+A_audio,Harry/improved-general-commitment-challenge-disf.wav,improved-general-commitment-challenge-disf.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,c9177cc090ec,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I realized I couldn't do both well""",4,4,4,4,6,,True,27.6,,2026-12-18T05:52:36
+A_audio,Harry/improved-finance-product-challenge-disf.wav,improved-finance-product-challenge-disf.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,a2403cd2d86d,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 3
+completeness: 4
+overall: 5
+
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, and then explained it as basically, pay taxes now or pay taxes later.""",4,4,3,4,5,,True,33.26,,2026-12-18T05:53:09
+A_audio,Harry/improved-consulting-client-challenge-disf.wav,improved-consulting-client-challenge-disf.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,3560ec59268e,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I asked them to walk me through their thinking, so I could understand it better.""",4,4,4,4,6,,True,30.16,,2026-12-18T05:53:39
+A_audio,Harry/improved-general-self-introduction.wav,improved-general-self-introduction.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,3a70abf5275c,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 2
+completeness: 4
+overall: 5
+evidence_quote: ""I think I'm a strong candidate because I have solid experience with customers, I'm getting more familiar with financial products, and I'm pretty detail-oriented, which helps me catch mistakes early.""",4,4,2,4,5,,True,36.63,,2026-12-18T05:54:16
+A_audio,Harry/improved-general-commitment-challenge.wav,improved-general-commitment-challenge.wav,Personal-Commitment,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,c9177cc090ec,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I realized I couldn't do both well""",4,4,4,4,6,,True,28.95,,2026-12-18T05:54:45
+A_audio,Harry/improved-finance-product-challenge.wav,improved-finance-product-challenge.wav,Financial-Product,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,a2403cd2d86d,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I asked them some questions about their tax situation and timeline first, then explained it as basically, pay taxes now or pay taxes later.""",4,4,4,4,6,,True,32.96,,2026-12-18T05:55:18
+A_audio,Harry/improved-consulting-client-challenge.wav,improved-consulting-client-challenge.wav,Client-Disagreement,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,3560ec59268e,"greedy,max_new_tokens=110","relevance: 4
+evidence: 4
+reasoning: 4
+completeness: 4
+overall: 6
+evidence_quote: ""I asked them to walk me through their thinking so I could understand it better.""",4,4,4,4,6,,True,30.85,,2026-12-18T05:55:49
+A_audio,Lee/improved-general-self-introduction-disf.wav,improved-general-self-introduction-disf.wav,Personal-Introduction,mistralai/Voxtral-Mini-3B-2507,3060fe34b35ba5d44202ce9ff3c097642914f8f3,content-v1,3a70abf5275c,"greedy,max_new_tokens=110","relevance: 4
+evidence: 3
+reasoning: 3
+completeness: 4
+overall: 5
+evidence_quote: ""I really enjoy being that connection between the technical side and clients, just helping people understand their options.""",4,3,3,4,5,,True,31.47,,2026-12-18T05:56:20

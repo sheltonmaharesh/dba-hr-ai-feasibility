@@ -1,0 +1,38 @@
+{
+  "histories_by_split": {
+    "test": 227,
+    "train": 1720,
+    "validation": 217
+  },
+  "experiences_by_split": {
+    "test": 1050,
+    "train": 7912,
+    "validation": 957
+  },
+  "problems_by_split": {
+    "test": 823,
+    "train": 6192,
+    "validation": 740
+  },
+  "n_industries": 24,
+  "n_distinct_occ": 1155,
+  "n_distinct_target_occ_test_unseen_in_train": 47,
+  "share_test_targets_unseen_in_train": 0.06682867557715674,
+  "missing_start": 0.0,
+  "missing_end_excl_current": 0.0,
+  "current_roles": 1707,
+  "empty_description": 0.0008065329166246597,
+  "description_words_median": 56.0,
+  "share_start_decreasing_vs_previous_role": 0.0,
+  "share_overlapping_roles": 0.12047585442080855,
+  "year_min": 1753.0833333333333,
+  "year_max": 2021.3333333333333,
+  "dup_identifier_across_splits": 0,
+  "test_descriptions_exactly_in_train": 0.0,
+  "test_target_equals_last_occ": 0.1701093560145808,
+  "test_target_in_history_any": 0.2648845686512758,
+  "test_target_new_occ": 0.7351154313487241,
+  "tenure_last_years_median": 2.0,
+  "gap_before_target_years_median_EDA_ONLY": 0.0,
+  "share_gaps_gt_6mo_EDA_ONLY": 0.17511283043197937
+}

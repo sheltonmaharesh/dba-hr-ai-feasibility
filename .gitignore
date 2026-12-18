@@ -1,0 +1,9 @@
+.venv/
+models_cache/
+data/raw/
+data/processed/
+__pycache__/
+*.pyc
+.env
+results/logs/
+.pytest_cache/
