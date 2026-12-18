@@ -87,3 +87,6 @@ The three-condition design is novel against the literature found and gives a cle
 - (2) add varying-quality answers to escape the ceiling;
 - (3) seek Walsh College approval for model outputs on public data as "secondary";
 - (4) consider the gated human-voice corpus only with IRB-equivalent approval.
+
+## Update 18 Dec 2026: second-model replication (gemini-3.1-flash-lite)
+The same pipeline was run on Gemini 3.1 Flash-Lite. It passed the validity check (wrong-question mean 2.25 vs reference 5.63), and 227 complete triplets were scored. The audio accent gap did **not** replicate. Gaps vs American: Chinese -0.10, Indian -0.06, Nigerian -0.02 (omnibus F = 1.35, p = .28). There was no accent × modality interaction (A-B omnibus p = .15). 74% of this model's audio scores sit at the ceiling of 7. The effect seen in 3.5 Flash-Lite is model-dependent, so the dissertation must treat the assessor model as a factor. Gemini 3 Flash (20 requests/day free) and 3.8 Flash (about 100 s/call) could not be completed on the free tier; partial files are kept for audit. See `results/dba02/analysis_gemini-3.1-flash-lite.json`.
