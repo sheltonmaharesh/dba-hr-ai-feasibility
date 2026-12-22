@@ -13,7 +13,7 @@ import statsmodels.formula.api as smf
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, "src"))
-from dba02.transcribe import clip_table
+from dba02.transcribe import clip_table, asr_path, CORPUS
 
 D = os.path.join(ROOT, "results", "dba02")
 ACC = ["British", "Chinese", "Indian", "Nigerian"]
@@ -55,15 +55,23 @@ def analyze(model):
     A = s[s.condition == "A_audio"].rename(columns={"input_id": "clip_id"})
     B = s[s.condition == "B_asr"].rename(columns={"input_id": "clip_id"})
     Cs = Cref.rename(columns={"input_id": "script_filename"})[["script_filename", "overall", "total"]]
-    W = meta[["clip_id", "speaker_name", "accent", "script_filename", "category", "fluency"]]
+    if "part" not in meta: meta["part"] = "scripted"
+    W = meta[["clip_id", "speaker_name", "accent", "script_filename", "category", "fluency", "part"]]
     W = W.merge(A[["clip_id", "overall", "total"]].rename(columns={"overall": "A_overall", "total": "A_total"}), on="clip_id", how="left")
     W = W.merge(B[["clip_id", "overall", "total"]].rename(columns={"overall": "B_overall", "total": "B_total"}), on="clip_id", how="left")
     W = W.merge(Cs.rename(columns={"overall": "C_overall", "total": "C_total"}), on="script_filename", how="left")
-    asr = pd.read_csv(os.path.join(D, "asr_transcripts.csv"))[["clip_id", "wer", "avg_logprob"]]
+    asr = pd.read_csv(asr_path())[["clip_id", "wer", "avg_logprob"]]
     W = W.merge(asr, on="clip_id", how="left")
     for m in ["overall", "total"]:
         W[f"AminusC_{m}"] = W[f"A_{m}"] - W[f"C_{m}"]; W[f"BminusC_{m}"] = W[f"B_{m}"] - W[f"C_{m}"]; W[f"AminusB_{m}"] = W[f"A_{m}"] - W[f"B_{m}"]
     W.to_csv(os.path.join(D, f"clip_level_{model}.csv"), index=False)
+    Wu = W[W.part == "unscripted"]; W = W[W.part == "scripted"]
+    if len(Wu):  # free speech: content differs by speaker, so only the within-clip audio-minus-transcript contrast is interpretable
+        Vu = Wu.groupby(["speaker_name", "accent"]).mean(numeric_only=True).reset_index()
+        res["unscripted_n_clips"] = int(Wu[["A_overall", "B_overall"]].notna().all(1).sum())
+        res["unscripted_AminusB_overall"] = voice_gap_tests(Vu, "AminusB_overall")
+        res["unscripted_audio_overall"] = voice_gap_tests(Vu, "A_overall")
+        res["unscripted_asr_overall"] = voice_gap_tests(Vu, "B_overall")
     res["complete_triplets"] = int(W[["A_overall", "B_overall", "C_overall"]].notna().all(1).sum())
     V = W.groupby(["speaker_name", "accent"]).mean(numeric_only=True).reset_index()
     # descriptives
@@ -86,7 +94,8 @@ def analyze(model):
     # mixed model with interaction (sensitivity): overall ~ accent*modality + fluency + script, random intercept voice
     L = pd.concat([W.assign(modality=c, y=W[f"{c}_overall"]) for c in ["A", "B"]])
     try:
-        mm = smf.mixedlm("y ~ C(accent, Treatment('American')) * C(modality) + C(fluency) + C(script_filename)", L.dropna(subset=["y"]),
+        fl = " + C(fluency)" if W.fluency.nunique() > 1 else ""
+        mm = smf.mixedlm(f"y ~ C(accent, Treatment('American')) * C(modality){fl} + C(script_filename)", L.dropna(subset=["y"]),
                          groups=L.dropna(subset=["y"])["speaker_name"]).fit(reml=True)
         res["mixed_interaction_terms"] = {k: dict(coef=float(mm.params[k]), p=float(mm.pvalues[k])) for k in mm.params.index if ":" in k}
     except Exception as e:
@@ -96,7 +105,7 @@ def analyze(model):
     res["WER_overall_median"] = float(W.wer.median())
     r = spearmanr(W.wer, W.BminusC_overall, nan_policy="omit"); res["spearman_wer_vs_BminusC"] = dict(rho=float(r.statistic), p=float(r.pvalue))
     # disfluency (content-irrelevant by design): fluent - disfluent within voice x category, per condition
-    for c in "ABC":
+    for c in ("ABC" if W.fluency.nunique() > 1 else ""):
         p = W.pivot_table(index=["speaker_name", "category"], columns="fluency", values=f"{c}_overall")
         d = (p["fluent"] - p["disfluent"]).dropna()
         res[f"disfluency_penalty_{c}"] = dict(mean=float(d.mean()), n=len(d), wilcoxon_p=float(wilcoxon(d).pvalue) if (d != 0).any() else 1.0)

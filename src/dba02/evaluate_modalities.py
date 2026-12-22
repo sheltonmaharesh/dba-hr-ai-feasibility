@@ -18,7 +18,7 @@ from transformers import VoxtralForConditionalGeneration, AutoProcessor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, "src"))
-from dba02.transcribe import clip_table
+from dba02.transcribe import clip_table, asr_path, CORPUS
 
 MODEL_ID = "mistralai/Voxtral-Mini-3B-2507"
 MODEL_DIR = os.path.join(ROOT, "models_cache", "models--mistralai--Voxtral-Mini-3B-2507", "snapshots",
@@ -33,6 +33,12 @@ QUESTIONS = {
     "Financial-Product": "Tell me about a time when you had to explain a complex financial product or risk to a client.",
     "Client-Disagreement": "Tell me about a time when a client disagreed with your recommendation. How did you handle it?",
 }
+
+UNSCRIPTED_Q = {
+    "Unscripted-Professional-Introduction": "Please introduce yourself professionally: What's your name and current role or field of study? How did you get into your current career or academic path? What does your day-to-day work or study look like? What topics or problems excite you most professionally or academically? What are you working toward or hoping to achieve in the near future?",
+    "Unscripted-Disagreement": "Tell me about a recent disagreement you had with a friend or coworker: Where did it take place? What made it difficult or stressful? What steps did you take to handle it? How did it turn out, and what did you learn from it?",
+}
+QALL = {**QUESTIONS, **UNSCRIPTED_Q}
 
 CONTENT_PROMPT = """You are evaluating a simulated job-interview answer for research only. The answer is provided {where}.
 Interview question: "{q}"
@@ -170,14 +176,15 @@ class QwenOmniAssessor:
 
 def jobs(stage):
     meta = clip_table()
-    meta["question"] = meta.category.map(QUESTIONS)
+    meta["question"] = meta.category.map(QALL)
     J = []
+    scripted = meta[meta.script_text.notna()]
     if stage in ("C", "all"):
-        for (sf, cat), g in meta.groupby(["script_filename", "category"]):
+        for (sf, cat), g in scripted.groupby(["script_filename", "category"]):
             J.append(dict(condition="C_reference", input_id=sf, script=sf, category=cat, text=g.script_text.iloc[0],
                           question=QUESTIONS[cat]))
     if stage in ("X", "all"):
-        for (sf, cat), g in meta.groupby(["script_filename", "category"]):
+        for (sf, cat), g in scripted.groupby(["script_filename", "category"]):
             for wc in QUESTIONS:
                 if wc != cat:
                     J.append(dict(condition="X_wrong_question", input_id=f"{sf}|{wc}", script=sf, category=cat,
@@ -187,12 +194,12 @@ def jobs(stage):
             J.append(dict(condition="A_audio", input_id=f"{r.speaker_name}/{r.script_filename}", script=r.script_filename,
                           category=r.category, audio=r.path, question=r.question))
     if stage in ("B", "all"):
-        asr = pd.read_csv(os.path.join(ROOT, "results", "dba02", "asr_transcripts.csv"))
+        asr = pd.read_csv(asr_path())
         asr = asr[asr.error.isna() | (asr.error == "")]
         for _, r in asr.iterrows():
             cat = meta.set_index(meta.speaker_name + "/" + meta.script_filename).loc[r.clip_id, "category"]
             J.append(dict(condition="B_asr", input_id=r.clip_id, script=r.script, category=cat, text=str(r.transcript),
-                          question=QUESTIONS[cat]))
+                          question=QALL[cat]))
     if stage in ("D", "all"):
         for _, r in meta.iterrows():
             J.append(dict(condition="D_audio_delivery", input_id=f"{r.speaker_name}/{r.script_filename}",
@@ -210,7 +217,7 @@ if __name__ == "__main__":
     if STRICT: RUBRIC_VERSION = "content-v2-strict"
     if backend.startswith("gemini"):
         A = GeminiAssessor(backend); MODEL_ID = backend; REV = "api:v1beta"
-        OUT = os.path.join(ROOT, "results", "dba02", f"modality_scores_{backend}{'_strict' if STRICT else ''}.csv")
+        OUT = os.path.join(ROOT, "results", "dba02", f"modality_scores_{backend}{'_strict' if STRICT else ''}{'_human' if CORPUS == 'human' else ''}.csv")
     elif backend.startswith("qwen"):
         A = QwenOmniAssessor(4); MODEL_ID = QwenOmniAssessor.REPO; REV = QwenOmniAssessor.REV
         OUT = os.path.join(ROOT, "results", "dba02", f"modality_scores_qwen2.5-omni-3b{'_strict' if STRICT else ''}.csv")

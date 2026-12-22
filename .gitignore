@@ -7,3 +7,8 @@ __pycache__/
 .env
 results/logs/
 .pytest_cache/
+
+# human-voice corpus: transcripts and raw model outputs can contain spoken names (gated data, CC BY-NC 4.0)
+results/dba02/asr_transcripts_human.csv
+results/dba02/modality_scores_*_human.csv
+results/dba02/failed_attempts_*_human.csv

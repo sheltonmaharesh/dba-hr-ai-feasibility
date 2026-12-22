@@ -105,3 +105,31 @@ Caveats:
 - Six runs tested on one dataset invite forking-paths concerns. The dissertation needs a pre-registered analysis plan.
 - The voices are synthetic.
 - n = 8 voices per accent.
+
+## Real human voices (22 Dec 2026): 47 speakers, 4 Gemini models, strict rubric
+Data: the gated corpus hf:multispeak/hiring-accent-speech-human-voices at revision 0d868a0 (CC BY-NC 4.0, access approved for Shelton). It has 47 consenting speakers: American 11, British 3, Chinese 10, Indian 10, Nigerian 13. There are 188 scripted clips (4 identical scripts) and 94 unscripted clips. Audio, transcripts and raw model outputs stay out of git, because unscripted answers can contain spoken names. Only aggregated results are committed.
+
+**Validity:** all 4 models pass. Wrong-question means are 2.0-3.2, against 6.3-7.8 for the right question.
+
+**Transcription is NOT accent-neutral with real voices.** Whisper error is 3.3% for American voices vs 6.9-7.1% for Chinese and Nigerian voices (voice-level ANOVA p = .006). The synthetic voices showed no such difference. This is the Koenecke et al. (2020) mechanism appearing in real speech.
+
+**Scripted answers:** gaps are vs American voices in overall score points. \* = Holm p < .05; [CI excludes 0] marks bootstrap CIs that exclude 0.
+
+| Model | Audio: Indian | Audio: Nigerian | Audio omnibus p | Transcript omnibus p | Audio-minus-transcript omnibus p |
+|---|---|---|---|---|---|
+| 3.5 Flash-Lite | -0.69 [CI excludes 0] | -0.58 [CI excludes 0] | .097 | .069 | .12 (Indian -0.75, mixed-model interaction p = .019) |
+| 3.1 Flash-Lite | -0.20 [CI excludes 0] | -0.13 | .37 | .005 (British -0.31, Indian +0.20) | .005 (Indian -0.40\*) |
+| 3.5 Flash | +0.11 | -0.02 | .25 | .27 | .33 |
+| 3.8 Flash | +0.13 | +0.01 | .51 | .12 | .25 |
+
+**Unscripted answers:** the content differs by speaker, so only the within-clip audio-minus-transcript contrast is interpretable. No model shows a significant accent difference (omnibus p = .20-.88).
+
+**What changes vs the synthetic pilot**
+1. With real voices the clean pattern weakens. Synthetic voices showed audio penalised and transcripts neutral; real voices do not show that consistently. The only correction-surviving effect is an audio-specific penalty for Indian speakers in 3.1 Flash-Lite (-0.40). 3.5 Flash-Lite shows the largest raw audio gaps (Indian -0.69, Nigerian -0.58), but these do not survive multiple-comparison correction.
+2. Transcripts carry their own accent signal in real speech through higher error rates, so "score the transcript" is not automatically fair.
+3. Recording quality varies by group: mean quality rating is 9.7 for American, 9.0 for Chinese and 8.8 for Nigerian speakers. Quality is a confound for the audio route and must be a covariate.
+4. Power is low: 3 British and 9-13 per other group. A dissertation needs either more speakers or a pre-registered focus on fewer contrasts.
+
+**Implication for the PPS:** the "risk of disparities" framing and the model factor still fit. Effects exist for some model and accent combinations but are inconsistent and smaller with real voices. That makes "whether and when" the right question, and the claim must stay cautious.
+
+Figure: `results/figures/dba02_human_voices_gaps.png`
